@@ -1,0 +1,1009 @@
+
+[
+  {
+    "id": "ins_001",
+    "name": "Mohammad Saifur Rahman",
+    "slug": "mohammad-saifur-rahman",
+    "designation": "Senior Mathematics Instructor",
+    "department": "Mathematics",
+    "avatar": "https://i.pravatar.cc/500?img=12",
+    "coverImage": "https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1200",
+    "gender": "Male",
+    "email": "saifur.demo@example.com",
+    "phone": "+8801700000001",
+    "location": {
+      "city": "Dhaka",
+      "country": "Bangladesh"
+    },
+    "qualification": [
+      {
+        "degree": "BSc in Mathematics",
+        "institution": "University of Dhaka",
+        "year": 2015
+      },
+      {
+        "degree": "MSc in Applied Mathematics",
+        "institution": "University of Dhaka",
+        "year": 2017
+      }
+    ],
+    "experience": {
+      "years": 10,
+      "description": "10 years of teaching experience in school and secondary-level mathematics."
+    },
+    "specialization": [
+      "General Mathematics",
+      "Higher Mathematics",
+      "Algebra",
+      "Geometry",
+      "Trigonometry",
+      "Calculus"
+    ],
+    "teachingClasses": ["Class 6", "Class 7", "Class 8", "Class 9", "Class 10"],
+    "teachingGroups": ["General", "Science"],
+    "teachingMethod": [
+      "Concept-based Learning",
+      "Step-by-step Problem Solving",
+      "Visual Explanation",
+      "Exam-oriented Practice"
+    ],
+    "bio": "Mohammad Saifur Rahman একজন অভিজ্ঞ গণিত শিক্ষক। তিনি জটিল গাণিতিক বিষয়গুলো সহজ উদাহরণ এবং ধাপে ধাপে সমাধানের মাধ্যমে শিক্ষার্থীদের শেখাতে পছন্দ করেন। বিশেষ করে Algebra, Geometry এবং Higher Mathematics-এ তার দক্ষতা রয়েছে।",
+    "shortBio": "গণিতকে সহজ ও আনন্দদায়ক করে তোলাই তার শিক্ষাদানের মূল লক্ষ্য।",
+    "statistics": {
+      "totalStudents": 8500,
+      "totalCourses": 5,
+      "totalClasses": 1200,
+      "averageRating": 4.9,
+      "totalReviews": 420
+    },
+    "socialLinks": {
+      "facebook": "https://facebook.com/",
+      "youtube": "https://youtube.com/",
+      "linkedin": "https://linkedin.com/"
+    },
+    "languages": ["Bangla", "English"],
+    "isVerified": true,
+    "isFeatured": true,
+    "isActive": true,
+    "createdAt": "2026-01-10T10:00:00.000Z"
+  },
+  {
+    "id": "ins_002",
+    "name": "Nusrat Jahan",
+    "slug": "nusrat-jahan",
+    "designation": "Senior Bangla Instructor",
+    "department": "Bangla",
+    "avatar": "https://i.pravatar.cc/500?img=47",
+    "coverImage": "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=1200",
+    "gender": "Female",
+    "email": "nusrat.demo@example.com",
+    "phone": "+8801700000002",
+    "location": {
+      "city": "Dhaka",
+      "country": "Bangladesh"
+    },
+    "qualification": [
+      {
+        "degree": "BA in Bangla",
+        "institution": "University of Dhaka",
+        "year": 2016
+      },
+      {
+        "degree": "MA in Bangla",
+        "institution": "University of Dhaka",
+        "year": 2018
+      }
+    ],
+    "experience": {
+      "years": 8,
+      "description": "Experienced in teaching Bangla literature, grammar and creative writing."
+    },
+    "specialization": [
+      "Bangla 1st Paper",
+      "Bangla 2nd Paper",
+      "Bangla Grammar",
+      "Creative Writing",
+      "Literature Analysis"
+    ],
+    "teachingClasses": ["Class 6", "Class 7", "Class 8", "Class 9", "Class 10", "Class 11", "Class 12"],
+    "teachingGroups": ["General", "Science", "Humanities", "Business Studies"],
+    "teachingMethod": [
+      "Literature Analysis",
+      "Creative Question Solving",
+      "Grammar Practice",
+      "Writing Improvement"
+    ],
+    "bio": "Nusrat Jahan বাংলা ভাষা ও সাহিত্যের একজন অভিজ্ঞ শিক্ষক। শিক্ষার্থীদের গদ্য, পদ্য, ব্যাকরণ এবং সৃজনশীল লেখার দক্ষতা উন্নয়নে কাজ করেন।",
+    "shortBio": "বাংলা সাহিত্য ও ব্যাকরণ সহজভাবে শেখানোর অভিজ্ঞ শিক্ষক।",
+    "statistics": {
+      "totalStudents": 6200,
+      "totalCourses": 7,
+      "totalClasses": 980,
+      "averageRating": 4.8,
+      "totalReviews": 310
+    },
+    "socialLinks": {
+      "facebook": "https://facebook.com/",
+      "youtube": "https://youtube.com/",
+      "linkedin": "https://linkedin.com/"
+    },
+    "languages": ["Bangla", "English"],
+    "isVerified": true,
+    "isFeatured": true,
+    "isActive": true,
+    "createdAt": "2026-01-12T10:00:00.000Z"
+  },
+  {
+    "id": "ins_003",
+    "name": "Tanvir Ahmed",
+    "slug": "tanvir-ahmed",
+    "designation": "English Language Instructor",
+    "department": "English",
+    "avatar": "https://i.pravatar.cc/500?img=13",
+    "coverImage": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=1200",
+    "gender": "Male",
+    "email": "tanvir.demo@example.com",
+    "phone": "+8801700000003",
+    "location": {
+      "city": "Dhaka",
+      "country": "Bangladesh"
+    },
+    "qualification": [
+      {
+        "degree": "BA in English",
+        "institution": "Jahangirnagar University",
+        "year": 2017
+      },
+      {
+        "degree": "MA in English",
+        "institution": "Jahangirnagar University",
+        "year": 2019
+      }
+    ],
+    "experience": {
+      "years": 7,
+      "description": "Teaching English grammar, reading, writing and communication skills."
+    },
+    "specialization": [
+      "English 1st Paper",
+      "English 2nd Paper",
+      "Grammar",
+      "Reading Comprehension",
+      "Writing Skills",
+      "Vocabulary"
+    ],
+    "teachingClasses": ["Class 6", "Class 7", "Class 8", "Class 9", "Class 10", "Class 11", "Class 12"],
+    "teachingGroups": ["General", "Science", "Humanities", "Business Studies"],
+    "teachingMethod": [
+      "Grammar Fundamentals",
+      "Practical Examples",
+      "Reading Practice",
+      "Writing Exercises",
+      "Vocabulary Building"
+    ],
+    "bio": "Tanvir Ahmed ইংরেজি ভাষা ও ব্যাকরণ শেখানোর একজন অভিজ্ঞ প্রশিক্ষক। শিক্ষার্থীদের grammar, reading comprehension এবং writing skills উন্নত করতে কাজ করেন।",
+    "shortBio": "English grammar ও communication skills development specialist.",
+    "statistics": {
+      "totalStudents": 9200,
+      "totalCourses": 8,
+      "totalClasses": 1450,
+      "averageRating": 4.9,
+      "totalReviews": 510
+    },
+    "socialLinks": {
+      "facebook": "https://facebook.com/",
+      "youtube": "https://youtube.com/",
+      "linkedin": "https://linkedin.com/"
+    },
+    "languages": ["Bangla", "English"],
+    "isVerified": true,
+    "isFeatured": true,
+    "isActive": true,
+    "createdAt": "2026-01-15T10:00:00.000Z"
+  },
+  {
+    "id": "ins_004",
+    "name": "Fahim Hasan",
+    "slug": "fahim-hasan",
+    "designation": "Physics Instructor",
+    "department": "Physics",
+    "avatar": "https://i.pravatar.cc/500?img=11",
+    "coverImage": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=1200",
+    "gender": "Male",
+    "email": "fahim.demo@example.com",
+    "phone": "+8801700000004",
+    "location": {
+      "city": "Dhaka",
+      "country": "Bangladesh"
+    },
+    "qualification": [
+      {
+        "degree": "BSc in Physics",
+        "institution": "University of Dhaka",
+        "year": 2016
+      },
+      {
+        "degree": "MSc in Physics",
+        "institution": "University of Dhaka",
+        "year": 2018
+      }
+    ],
+    "experience": {
+      "years": 8,
+      "description": "Experienced in HSC Physics and secondary-level science education."
+    },
+    "specialization": [
+      "Physics 1st Paper",
+      "Physics 2nd Paper",
+      "Mechanics",
+      "Electricity",
+      "Magnetism",
+      "Modern Physics"
+    ],
+    "teachingClasses": ["Class 9", "Class 10", "Class 11", "Class 12"],
+    "teachingGroups": ["Science"],
+    "teachingMethod": [
+      "Conceptual Physics",
+      "Numerical Problem Solving",
+      "Real-life Demonstrations",
+      "Board Question Analysis"
+    ],
+    "bio": "Fahim Hasan পদার্থবিজ্ঞানের একজন অভিজ্ঞ শিক্ষক। তিনি তাত্ত্বিক বিষয়গুলোকে বাস্তব উদাহরণ, চিত্র এবং গাণিতিক সমস্যা সমাধানের মাধ্যমে সহজভাবে উপস্থাপন করেন।",
+    "shortBio": "Physics concepts এবং numerical problem solving specialist.",
+    "statistics": {
+      "totalStudents": 7500,
+      "totalCourses": 5,
+      "totalClasses": 1100,
+      "averageRating": 4.9,
+      "totalReviews": 390
+    },
+    "socialLinks": {
+      "facebook": "https://facebook.com/",
+      "youtube": "https://youtube.com/",
+      "linkedin": "https://linkedin.com/"
+    },
+    "languages": ["Bangla", "English"],
+    "isVerified": true,
+    "isFeatured": true,
+    "isActive": true,
+    "createdAt": "2026-01-17T10:00:00.000Z"
+  },
+  {
+    "id": "ins_005",
+    "name": "Sadia Islam",
+    "slug": "sadia-islam",
+    "designation": "Chemistry Instructor",
+    "department": "Chemistry",
+    "avatar": "https://i.pravatar.cc/500?img=44",
+    "coverImage": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=1200",
+    "gender": "Female",
+    "email": "sadia.demo@example.com",
+    "phone": "+8801700000005",
+    "location": {
+      "city": "Dhaka",
+      "country": "Bangladesh"
+    },
+    "qualification": [
+      {
+        "degree": "BSc in Chemistry",
+        "institution": "University of Dhaka",
+        "year": 2017
+      },
+      {
+        "degree": "MSc in Chemistry",
+        "institution": "University of Dhaka",
+        "year": 2019
+      }
+    ],
+    "experience": {
+      "years": 7,
+      "description": "Specialized in teaching chemistry concepts and laboratory-based topics."
+    },
+    "specialization": [
+      "Chemistry 1st Paper",
+      "Chemistry 2nd Paper",
+      "Organic Chemistry",
+      "Inorganic Chemistry",
+      "Chemical Reactions",
+      "Electrochemistry"
+    ],
+    "teachingClasses": ["Class 9", "Class 10", "Class 11", "Class 12"],
+    "teachingGroups": ["Science"],
+    "teachingMethod": [
+      "Conceptual Explanation",
+      "Chemical Equation Practice",
+      "Visual Learning",
+      "Numerical Problem Solving"
+    ],
+    "bio": "Sadia Islam রসায়ন বিষয়ে অভিজ্ঞ শিক্ষক। জটিল রাসায়নিক বিক্রিয়া, পর্যায় সারণি এবং Organic Chemistry সহজভাবে শেখানোর মাধ্যমে শিক্ষার্থীদের পরীক্ষার প্রস্তুতিতে সহায়তা করেন।",
+    "shortBio": "Chemistry এবং organic reaction specialist.",
+    "statistics": {
+      "totalStudents": 5800,
+      "totalCourses": 4,
+      "totalClasses": 850,
+      "averageRating": 4.8,
+      "totalReviews": 275
+    },
+    "socialLinks": {
+      "facebook": "https://facebook.com/",
+      "youtube": "https://youtube.com/",
+      "linkedin": "https://linkedin.com/"
+    },
+    "languages": ["Bangla", "English"],
+    "isVerified": true,
+    "isFeatured": false,
+    "isActive": true,
+    "createdAt": "2026-01-19T10:00:00.000Z"
+  },
+  {
+    "id": "ins_006",
+    "name": "Arif Hossain",
+    "slug": "arif-hossain",
+    "designation": "Biology Instructor",
+    "department": "Biology",
+    "avatar": "https://i.pravatar.cc/500?img=14",
+    "coverImage": "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?w=1200",
+    "gender": "Male",
+    "email": "arif.demo@example.com",
+    "phone": "+8801700000006",
+    "location": {
+      "city": "Dhaka",
+      "country": "Bangladesh"
+    },
+    "qualification": [
+      {
+        "degree": "BSc in Zoology",
+        "institution": "University of Dhaka",
+        "year": 2016
+      },
+      {
+        "degree": "MSc in Zoology",
+        "institution": "University of Dhaka",
+        "year": 2018
+      }
+    ],
+    "experience": {
+      "years": 8,
+      "description": "Teaching biology, human physiology and life science."
+    },
+    "specialization": [
+      "Biology 1st Paper",
+      "Biology 2nd Paper",
+      "Cell Biology",
+      "Genetics",
+      "Human Physiology",
+      "Plant Biology"
+    ],
+    "teachingClasses": ["Class 9", "Class 10", "Class 11", "Class 12"],
+    "teachingGroups": ["Science"],
+    "teachingMethod": [
+      "Diagram-based Learning",
+      "Visual Explanation",
+      "Concept Mapping",
+      "MCQ Practice"
+    ],
+    "bio": "Arif Hossain জীববিজ্ঞানের বিভিন্ন জটিল বিষয় চিত্র, বাস্তব উদাহরণ এবং সহজ ব্যাখ্যার মাধ্যমে শিক্ষার্থীদের শেখান।",
+    "shortBio": "Biology, genetics ও human physiology specialist.",
+    "statistics": {
+      "totalStudents": 6800,
+      "totalCourses": 5,
+      "totalClasses": 1000,
+      "averageRating": 4.9,
+      "totalReviews": 350
+    },
+    "socialLinks": {
+      "facebook": "https://facebook.com/",
+      "youtube": "https://youtube.com/",
+      "linkedin": "https://linkedin.com/"
+    },
+    "languages": ["Bangla", "English"],
+    "isVerified": true,
+    "isFeatured": true,
+    "isActive": true,
+    "createdAt": "2026-01-21T10:00:00.000Z"
+  },
+  {
+    "id": "ins_007",
+    "name": "Mahmudul Hasan",
+    "slug": "mahmudul-hasan",
+    "designation": "Higher Mathematics Instructor",
+    "department": "Higher Mathematics",
+    "avatar": "https://i.pravatar.cc/500?img=15",
+    "coverImage": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=1200",
+    "gender": "Male",
+    "email": "mahmud.demo@example.com",
+    "phone": "+8801700000007",
+    "location": {
+      "city": "Chattogram",
+      "country": "Bangladesh"
+    },
+    "qualification": [
+      {
+        "degree": "BSc in Mathematics",
+        "institution": "Chittagong University",
+        "year": 2015
+      },
+      {
+        "degree": "MSc in Mathematics",
+        "institution": "Chittagong University",
+        "year": 2017
+      }
+    ],
+    "experience": {
+      "years": 9,
+      "description": "Advanced mathematics and analytical problem-solving instructor."
+    },
+    "specialization": [
+      "Higher Mathematics 1st Paper",
+      "Higher Mathematics 2nd Paper",
+      "Calculus",
+      "Coordinate Geometry",
+      "Trigonometry",
+      "Vectors",
+      "Probability"
+    ],
+    "teachingClasses": ["Class 9", "Class 10", "Class 11", "Class 12"],
+    "teachingGroups": ["Science"],
+    "teachingMethod": [
+      "Step-by-step Calculation",
+      "Shortcut Techniques",
+      "Concept Building",
+      "Exam Strategy"
+    ],
+    "bio": "Mahmudul Hasan উচ্চতর গণিত ও বিশ্লেষণধর্মী সমস্যা সমাধানে অভিজ্ঞ। তিনি শিক্ষার্থীদের কঠিন অঙ্কগুলো বিভিন্ন পদ্ধতিতে সমাধান করতে শেখান।",
+    "shortBio": "Higher Mathematics এবং advanced problem solving specialist.",
+    "statistics": {
+      "totalStudents": 7200,
+      "totalCourses": 6,
+      "totalClasses": 1250,
+      "averageRating": 4.9,
+      "totalReviews": 410
+    },
+    "socialLinks": {
+      "facebook": "https://facebook.com/",
+      "youtube": "https://youtube.com/",
+      "linkedin": "https://linkedin.com/"
+    },
+    "languages": ["Bangla", "English"],
+    "isVerified": true,
+    "isFeatured": true,
+    "isActive": true,
+    "createdAt": "2026-01-23T10:00:00.000Z"
+  },
+  {
+    "id": "ins_008",
+    "name": "Farzana Akter",
+    "slug": "farzana-akter",
+    "designation": "ICT and Computer Science Instructor",
+    "department": "ICT",
+    "avatar": "https://i.pravatar.cc/500?img=45",
+    "coverImage": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1200",
+    "gender": "Female",
+    "email": "farzana.demo@example.com",
+    "phone": "+8801700000008",
+    "location": {
+      "city": "Dhaka",
+      "country": "Bangladesh"
+    },
+    "qualification": [
+      {
+        "degree": "BSc in Computer Science and Engineering",
+        "institution": "BRAC University",
+        "year": 2017
+      },
+      {
+        "degree": "MSc in Computer Science",
+        "institution": "BRAC University",
+        "year": 2019
+      }
+    ],
+    "experience": {
+      "years": 7,
+      "description": "Teaching ICT, programming fundamentals and digital technology."
+    },
+    "specialization": [
+      "SSC ICT",
+      "HSC ICT",
+      "Computer Fundamentals",
+      "Number Systems",
+      "HTML",
+      "Programming Basics",
+      "Database"
+    ],
+    "teachingClasses": ["Class 6", "Class 7", "Class 8", "Class 9", "Class 10", "Class 11", "Class 12"],
+    "teachingGroups": ["General", "Science", "Humanities", "Business Studies"],
+    "teachingMethod": [
+      "Practical Demonstration",
+      "Project-based Learning",
+      "Visual Explanation",
+      "Programming Practice"
+    ],
+    "bio": "Farzana Akter ICT এবং কম্পিউটার প্রযুক্তি বিষয়ে অভিজ্ঞ প্রশিক্ষক। তিনি শিক্ষার্থীদের কম্পিউটারের মৌলিক ধারণা থেকে শুরু করে programming এবং database-এর প্রাথমিক বিষয়গুলো শেখান।",
+    "shortBio": "ICT, computer fundamentals এবং programming instructor.",
+    "statistics": {
+      "totalStudents": 5100,
+      "totalCourses": 7,
+      "totalClasses": 900,
+      "averageRating": 4.8,
+      "totalReviews": 280
+    },
+    "socialLinks": {
+      "facebook": "https://facebook.com/",
+      "youtube": "https://youtube.com/",
+      "linkedin": "https://linkedin.com/"
+    },
+    "languages": ["Bangla", "English"],
+    "isVerified": true,
+    "isFeatured": false,
+    "isActive": true,
+    "createdAt": "2026-01-25T10:00:00.000Z"
+  },
+  {
+    "id": "ins_009",
+    "name": "Sabbir Ahmed",
+    "slug": "sabbir-ahmed",
+    "designation": "History and Humanities Instructor",
+    "department": "Humanities",
+    "avatar": "https://i.pravatar.cc/500?img=52",
+    "coverImage": "https://images.unsplash.com/photo-1461360370896-922624d12aa1?w=1200",
+    "gender": "Male",
+    "email": "sabbir.demo@example.com",
+    "phone": "+8801700000009",
+    "location": {
+      "city": "Dhaka",
+      "country": "Bangladesh"
+    },
+    "qualification": [
+      {
+        "degree": "BA in History",
+        "institution": "University of Dhaka",
+        "year": 2016
+      },
+      {
+        "degree": "MA in History",
+        "institution": "University of Dhaka",
+        "year": 2018
+      }
+    ],
+    "experience": {
+      "years": 8,
+      "description": "Teaching history, civilization and Bangladesh studies."
+    },
+    "specialization": [
+      "History",
+      "Bangladesh History",
+      "World Civilization",
+      "Liberation War",
+      "Islamic History"
+    ],
+    "teachingClasses": ["Class 9", "Class 10", "Class 11", "Class 12"],
+    "teachingGroups": ["Humanities"],
+    "teachingMethod": [
+      "Timeline-based Learning",
+      "Historical Analysis",
+      "Storytelling",
+      "Creative Question Practice"
+    ],
+    "bio": "Sabbir Ahmed ইতিহাস ও মানবিক বিভাগের বিভিন্ন বিষয় সহজ গল্প, ঐতিহাসিক ঘটনা এবং বিশ্লেষণের মাধ্যমে শিক্ষার্থীদের শেখান।",
+    "shortBio": "History এবং civilization specialist.",
+    "statistics": {
+      "totalStudents": 4800,
+      "totalCourses": 4,
+      "totalClasses": 760,
+      "averageRating": 4.8,
+      "totalReviews": 220
+    },
+    "socialLinks": {
+      "facebook": "https://facebook.com/",
+      "youtube": "https://youtube.com/",
+      "linkedin": "https://linkedin.com/"
+    },
+    "languages": ["Bangla", "English"],
+    "isVerified": true,
+    "isFeatured": false,
+    "isActive": true,
+    "createdAt": "2026-01-27T10:00:00.000Z"
+  },
+  {
+    "id": "ins_010",
+    "name": "Nafisa Rahman",
+    "slug": "nafisa-rahman",
+    "designation": "Economics and Civics Instructor",
+    "department": "Humanities",
+    "avatar": "https://i.pravatar.cc/500?img=48",
+    "coverImage": "https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1200",
+    "gender": "Female",
+    "email": "nafisa.demo@example.com",
+    "phone": "+8801700000010",
+    "location": {
+      "city": "Dhaka",
+      "country": "Bangladesh"
+    },
+    "qualification": [
+      {
+        "degree": "BSS in Economics",
+        "institution": "University of Dhaka",
+        "year": 2017
+      },
+      {
+        "degree": "MSS in Economics",
+        "institution": "University of Dhaka",
+        "year": 2019
+      }
+    ],
+    "experience": {
+      "years": 7,
+      "description": "Experienced in economics, civics and social science education."
+    },
+    "specialization": [
+      "Economics",
+      "Civics and Good Governance",
+      "Political Science",
+      "Microeconomics",
+      "Macroeconomics",
+      "Bangladesh Economy"
+    ],
+    "teachingClasses": ["Class 9", "Class 10", "Class 11", "Class 12"],
+    "teachingGroups": ["Humanities"],
+    "teachingMethod": [
+      "Real-life Economic Examples",
+      "Conceptual Explanation",
+      "Graph-based Learning",
+      "Analytical Question Solving"
+    ],
+    "bio": "Nafisa Rahman অর্থনীতি ও পৌরনীতি বিষয়ে অভিজ্ঞ শিক্ষক। তিনি বাস্তব জীবনের উদাহরণ এবং গ্রাফের মাধ্যমে শিক্ষার্থীদের অর্থনৈতিক ধারণাগুলো পরিষ্কার করেন।",
+    "shortBio": "Economics এবং social science specialist.",
+    "statistics": {
+      "totalStudents": 3900,
+      "totalCourses": 4,
+      "totalClasses": 650,
+      "averageRating": 4.9,
+      "totalReviews": 195
+    },
+    "socialLinks": {
+      "facebook": "https://facebook.com/",
+      "youtube": "https://youtube.com/",
+      "linkedin": "https://linkedin.com/"
+    },
+    "languages": ["Bangla", "English"],
+    "isVerified": true,
+    "isFeatured": true,
+    "isActive": true,
+    "createdAt": "2026-01-29T10:00:00.000Z"
+  },
+  {
+    "id": "ins_011",
+    "name": "Rakibul Islam",
+    "slug": "rakibul-islam",
+    "designation": "Accounting Instructor",
+    "department": "Accounting",
+    "avatar": "https://i.pravatar.cc/500?img=60",
+    "coverImage": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1200",
+    "gender": "Male",
+    "email": "rakib.demo@example.com",
+    "phone": "+8801700000011",
+    "location": {
+      "city": "Dhaka",
+      "country": "Bangladesh"
+    },
+    "qualification": [
+      {
+        "degree": "BBA in Accounting",
+        "institution": "University of Dhaka",
+        "year": 2015
+      },
+      {
+        "degree": "MBA in Accounting",
+        "institution": "University of Dhaka",
+        "year": 2017
+      }
+    ],
+    "experience": {
+      "years": 10,
+      "description": "Teaching accounting principles, financial statements and business calculations."
+    },
+    "specialization": [
+      "SSC Accounting",
+      "HSC Accounting 1st Paper",
+      "HSC Accounting 2nd Paper",
+      "Journal",
+      "Ledger",
+      "Financial Statements",
+      "Cost Accounting"
+    ],
+    "teachingClasses": ["Class 9", "Class 10", "Class 11", "Class 12"],
+    "teachingGroups": ["Business Studies"],
+    "teachingMethod": [
+      "Practical Accounting",
+      "Step-by-step Calculation",
+      "Financial Statement Analysis",
+      "Exam-oriented Practice"
+    ],
+    "bio": "Rakibul Islam হিসাববিজ্ঞান বিষয়ে দীর্ঘদিন ধরে শিক্ষার্থীদের প্রশিক্ষণ দিচ্ছেন। তিনি Journal, Ledger, Trial Balance এবং Financial Statements-এর মতো বিষয়গুলো সহজ পদ্ধতিতে শেখান।",
+    "shortBio": "Accounting এবং financial statement specialist.",
+    "statistics": {
+      "totalStudents": 8800,
+      "totalCourses": 6,
+      "totalClasses": 1350,
+      "averageRating": 4.9,
+      "totalReviews": 480
+    },
+    "socialLinks": {
+      "facebook": "https://facebook.com/",
+      "youtube": "https://youtube.com/",
+      "linkedin": "https://linkedin.com/"
+    },
+    "languages": ["Bangla", "English"],
+    "isVerified": true,
+    "isFeatured": true,
+    "isActive": true,
+    "createdAt": "2026-02-01T10:00:00.000Z"
+  },
+  {
+    "id": "ins_012",
+    "name": "Mehedi Hasan",
+    "slug": "mehedi-hasan",
+    "designation": "Finance and Banking Instructor",
+    "department": "Finance",
+    "avatar": "https://i.pravatar.cc/500?img=53",
+    "coverImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200",
+    "gender": "Male",
+    "email": "mehedi.demo@example.com",
+    "phone": "+8801700000012",
+    "location": {
+      "city": "Chattogram",
+      "country": "Bangladesh"
+    },
+    "qualification": [
+      {
+        "degree": "BBA in Finance",
+        "institution": "University of Chittagong",
+        "year": 2016
+      },
+      {
+        "degree": "MBA in Finance",
+        "institution": "University of Chittagong",
+        "year": 2018
+      }
+    ],
+    "experience": {
+      "years": 8,
+      "description": "Specialized in finance, banking and insurance education."
+    },
+    "specialization": [
+      "Finance",
+      "Banking",
+      "Insurance",
+      "Financial Planning",
+      "Investment",
+      "Financial Markets"
+    ],
+    "teachingClasses": ["Class 9", "Class 10", "Class 11", "Class 12"],
+    "teachingGroups": ["Business Studies"],
+    "teachingMethod": [
+      "Practical Examples",
+      "Financial Calculations",
+      "Case Studies",
+      "Conceptual Learning"
+    ],
+    "bio": "Mehedi Hasan ফিন্যান্স ও ব্যাংকিং বিষয়ে অভিজ্ঞ প্রশিক্ষক। তিনি শিক্ষার্থীদের আর্থিক ব্যবস্থাপনা, ব্যাংকিং কার্যক্রম এবং বিনিয়োগের মৌলিক ধারণা শেখান।",
+    "shortBio": "Finance, banking এবং investment specialist.",
+    "statistics": {
+      "totalStudents": 4600,
+      "totalCourses": 4,
+      "totalClasses": 780,
+      "averageRating": 4.8,
+      "totalReviews": 230
+    },
+    "socialLinks": {
+      "facebook": "https://facebook.com/",
+      "youtube": "https://youtube.com/",
+      "linkedin": "https://linkedin.com/"
+    },
+    "languages": ["Bangla", "English"],
+    "isVerified": true,
+    "isFeatured": false,
+    "isActive": true,
+    "createdAt": "2026-02-03T10:00:00.000Z"
+  },
+  {
+    "id": "ins_013",
+    "name": "Anika Sultana",
+    "slug": "anika-sultana",
+    "designation": "Business Management Instructor",
+    "department": "Business Studies",
+    "avatar": "https://i.pravatar.cc/500?img=49",
+    "coverImage": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=1200",
+    "gender": "Female",
+    "email": "anika.demo@example.com",
+    "phone": "+8801700000013",
+    "location": {
+      "city": "Dhaka",
+      "country": "Bangladesh"
+    },
+    "qualification": [
+      {
+        "degree": "BBA in Management",
+        "institution": "Jahangirnagar University",
+        "year": 2017
+      },
+      {
+        "degree": "MBA in Management",
+        "institution": "Jahangirnagar University",
+        "year": 2019
+      }
+    ],
+    "experience": {
+      "years": 7,
+      "description": "Teaching business organization, management and marketing."
+    },
+    "specialization": [
+      "Business Organization",
+      "Management",
+      "Marketing",
+      "Entrepreneurship",
+      "Production Management",
+      "Business Planning"
+    ],
+    "teachingClasses": ["Class 9", "Class 10", "Class 11", "Class 12"],
+    "teachingGroups": ["Business Studies"],
+    "teachingMethod": [
+      "Case-based Learning",
+      "Real Business Examples",
+      "Conceptual Discussion",
+      "Creative Question Practice"
+    ],
+    "bio": "Anika Sultana ব্যবসায় শিক্ষা বিভাগের শিক্ষার্থীদের ব্যবসায় সংগঠন, ব্যবস্থাপনা ও বিপণনের বিভিন্ন বিষয় বাস্তব উদাহরণের মাধ্যমে শেখান।",
+    "shortBio": "Business management এবং marketing specialist.",
+    "statistics": {
+      "totalStudents": 4200,
+      "totalCourses": 5,
+      "totalClasses": 700,
+      "averageRating": 4.9,
+      "totalReviews": 245
+    },
+    "socialLinks": {
+      "facebook": "https://facebook.com/",
+      "youtube": "https://youtube.com/",
+      "linkedin": "https://linkedin.com/"
+    },
+    "languages": ["Bangla", "English"],
+    "isVerified": true,
+    "isFeatured": true,
+    "isActive": true,
+    "createdAt": "2026-02-05T10:00:00.000Z"
+  },
+  {
+    "id": "ins_014",
+    "name": "Shakil Ahmed",
+    "slug": "shakil-ahmed",
+    "designation": "Geography and Social Science Instructor",
+    "department": "Humanities",
+    "avatar": "https://i.pravatar.cc/500?img=68",
+    "coverImage": "https://images.unsplash.com/photo-1524661135-423995f22d0b?w=1200",
+    "gender": "Male",
+    "email": "shakil.demo@example.com",
+    "phone": "+8801700000014",
+    "location": {
+      "city": "Rajshahi",
+      "country": "Bangladesh"
+    },
+    "qualification": [
+      {
+        "degree": "BSS in Geography",
+        "institution": "Rajshahi University",
+        "year": 2016
+      },
+      {
+        "degree": "MSS in Geography",
+        "institution": "Rajshahi University",
+        "year": 2018
+      }
+    ],
+    "experience": {
+      "years": 8,
+      "description": "Teaching geography, environment and social science."
+    },
+    "specialization": [
+      "Geography",
+      "Environmental Studies",
+      "Bangladesh Geography",
+      "Map Reading",
+      "Population Studies"
+    ],
+    "teachingClasses": ["Class 8", "Class 9", "Class 10", "Class 11", "Class 12"],
+    "teachingGroups": ["General", "Humanities"],
+    "teachingMethod": [
+      "Map-based Learning",
+      "Visual Demonstration",
+      "Environmental Examples",
+      "Analytical Question Solving"
+    ],
+    "bio": "Shakil Ahmed ভূগোল ও পরিবেশ বিষয়ে অভিজ্ঞ শিক্ষক। তিনি মানচিত্র, চিত্র এবং বাস্তব পরিবেশগত উদাহরণের মাধ্যমে শিক্ষার্থীদের শেখান।",
+    "shortBio": "Geography এবং environmental studies specialist.",
+    "statistics": {
+      "totalStudents": 3700,
+      "totalCourses": 4,
+      "totalClasses": 620,
+      "averageRating": 4.8,
+      "totalReviews": 180
+    },
+    "socialLinks": {
+      "facebook": "https://facebook.com/",
+      "youtube": "https://youtube.com/",
+      "linkedin": "https://linkedin.com/"
+    },
+    "languages": ["Bangla", "English"],
+    "isVerified": true,
+    "isFeatured": false,
+    "isActive": true,
+    "createdAt": "2026-02-07T10:00:00.000Z"
+  },
+  {
+    "id": "ins_015",
+    "name": "Rafsan Karim",
+    "slug": "rafsan-karim",
+    "designation": "General Science Instructor",
+    "department": "Science",
+    "avatar": "https://i.pravatar.cc/500?img=56",
+    "coverImage": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=1200",
+    "gender": "Male",
+    "email": "rafsan.demo@example.com",
+    "phone": "+8801700000015",
+    "location": {
+      "city": "Sylhet",
+      "country": "Bangladesh"
+    },
+    "qualification": [
+      {
+        "degree": "BSc in Environmental Science",
+        "institution": "Shahjalal University of Science and Technology",
+        "year": 2017
+      },
+      {
+        "degree": "MSc in Environmental Science",
+        "institution": "Shahjalal University of Science and Technology",
+        "year": 2019
+      }
+    ],
+    "experience": {
+      "years": 7,
+      "description": "Teaching general science and environmental science at secondary level."
+    },
+    "specialization": [
+      "General Science",
+      "Environmental Science",
+      "Human Biology",
+      "Basic Physics",
+      "Basic Chemistry",
+      "Scientific Methods"
+    ],
+    "teachingClasses": ["Class 6", "Class 7", "Class 8", "Class 9", "Class 10"],
+    "teachingGroups": ["General", "Science"],
+    "teachingMethod": [
+      "Experiment-based Learning",
+      "Real-life Examples",
+      "Visual Explanation",
+      "Interactive Discussion"
+    ],
+    "bio": "Rafsan Karim সাধারণ বিজ্ঞান ও পরিবেশবিজ্ঞানের বিষয়গুলো পরীক্ষণ, বাস্তব উদাহরণ এবং সহজ ব্যাখ্যার মাধ্যমে শিক্ষার্থীদের শেখান।",
+    "shortBio": "General science এবং environmental science specialist.",
+    "statistics": {
+      "totalStudents": 4100,
+      "totalCourses": 5,
+      "totalClasses": 680,
+      "averageRating": 4.8,
+      "totalReviews": 210
+    },
+    "socialLinks": {
+      "facebook": "https://facebook.com/",
+      "youtube": "https://youtube.com/",
+      "linkedin": "https://linkedin.com/"
+    },
+    "languages": ["Bangla", "English"],
+    "isVerified": true,
+    "isFeatured": false,
+    "isActive": true,
+    "createdAt": "2026-02-09T10:00:00.000Z"
+  }
+]

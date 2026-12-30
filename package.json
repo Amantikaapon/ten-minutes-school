@@ -11,9 +11,9 @@
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.5",
-    "framer-motion": "^15.0.3",
+    "framer-motion": "^15.0.4",
     "lucide": "^1.96.0",
-    "lucide-react": "^1.96.0",
+    "lucide-react": "^1.97.0",
     "motion": "^15.0.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",

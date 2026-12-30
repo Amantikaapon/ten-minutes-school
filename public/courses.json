@@ -1,0 +1,1255 @@
+
+[
+  {
+    "id": "class_6_all_subjects",
+    "title": "Class 6 Complete Academic Course",
+    "slug": "class-6-all-subjects",
+    "subtitle": "ষষ্ঠ শ্রেণির সকল বিষয়ের পূর্ণাঙ্গ একাডেমিক প্রস্তুতি",
+    "description": "ষষ্ঠ শ্রেণির শিক্ষার্থীদের জন্য NCTB curriculum অনুসরণ করে বাংলা, ইংরেজি, গণিত, বিজ্ঞান, ICT, বাংলাদেশ ও বিশ্বপরিচয় এবং অন্যান্য প্রয়োজনীয় বিষয়ের সম্পূর্ণ প্রস্তুতি।",
+    "thumbnail": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=1200",
+    "category": "Academic",
+    "subCategory": "School Academic",
+    "level": "Primary to Secondary",
+    "class": "6",
+    "exam": "Annual Examination",
+    "batch": "Class 6 - 2027",
+    "group": "General",
+    "curriculum": "NCTB",
+    "medium": "Bangla",
+    "language": "Bangla",
+    "subjects": [
+      {
+        "id": "c6_bangla",
+        "name": "Bangla",
+        "nameBn": "বাংলা",
+        "papers": ["Bangla 1st Paper", "Bangla 2nd Paper"],
+        "topics": ["গদ্য", "পদ্য", "গল্প", "কবিতা", "শব্দার্থ", "বাংলা ব্যাকরণ", "বাক্য গঠন", "অনুচ্ছেদ", "চিঠি ও দরখাস্ত", "রচনা"]
+      },
+      {
+        "id": "c6_english",
+        "name": "English",
+        "nameBn": "ইংরেজি",
+        "papers": ["English"],
+        "topics": ["Vocabulary", "Parts of Speech", "Sentence Structure", "Tense", "Articles", "Prepositions", "Reading Comprehension", "Paragraph Writing", "Letter Writing", "Story Writing", "Dialogue"]
+      },
+      {
+        "id": "c6_math",
+        "name": "Mathematics",
+        "nameBn": "গণিত",
+        "papers": ["General Mathematics"],
+        "topics": ["Natural Numbers", "Fractions", "Decimals", "Integers", "Ratio and Proportion", "Percentage", "Basic Algebra", "Equations", "Geometry", "Measurement", "Perimeter", "Area", "Data and Statistics"]
+      },
+      {
+        "id": "c6_science",
+        "name": "Science",
+        "nameBn": "বিজ্ঞান",
+        "papers": ["General Science"],
+        "topics": ["Scientific Investigation", "Living Organisms", "Plants and Animals", "Human Body", "Food and Nutrition", "Matter", "Force and Motion", "Energy", "Light", "Environment", "Earth and Space"]
+      },
+      {
+        "id": "c6_ict",
+        "name": "ICT",
+        "nameBn": "তথ্য ও যোগাযোগ প্রযুক্তি",
+        "papers": ["Information and Communication Technology"],
+        "topics": ["Introduction to ICT", "Computer Fundamentals", "Hardware", "Software", "Input and Output Devices", "Operating Systems", "Internet", "Digital Communication", "Cyber Safety"]
+      },
+      {
+        "id": "c6_bgs",
+        "name": "Bangladesh and Global Studies",
+        "nameBn": "বাংলাদেশ ও বিশ্বপরিচয়",
+        "papers": ["BGS"],
+        "topics": ["History of Bangladesh", "Geographical Location", "Culture and Heritage", "Society", "Family and Community", "Natural Resources", "Environment", "Citizenship", "Government", "Global Community"]
+      },
+      {
+        "id": "c6_agriculture",
+        "name": "Agricultural Studies",
+        "nameBn": "কৃষিশিক্ষা",
+        "papers": ["Agricultural Studies"],
+        "topics": ["Introduction to Agriculture", "Soil", "Crop Production", "Seeds", "Fertilizers", "Agricultural Tools", "Livestock", "Fisheries", "Agricultural Environment"]
+      },
+      {
+        "id": "c6_home_science",
+        "name": "Home Science",
+        "nameBn": "গার্হস্থ্য বিজ্ঞান",
+        "papers": ["Home Science"],
+        "topics": ["Family and Home", "Nutrition", "Food Safety", "Health and Hygiene", "Clothing", "Home Management", "Child Care"]
+      },
+      {
+        "id": "c6_work_education",
+        "name": "Work and Life Oriented Education",
+        "nameBn": "কর্ম ও জীবনমুখী শিক্ষা",
+        "papers": ["Work Education"],
+        "topics": ["Life Skills", "Problem Solving", "Practical Activities", "Teamwork", "Career Awareness", "Entrepreneurship Basics"]
+      },
+      {
+        "id": "c6_physical",
+        "name": "Physical Education and Health",
+        "nameBn": "শারীরিক শিক্ষা ও স্বাস্থ্য",
+        "papers": ["Physical Education"],
+        "topics": ["Physical Fitness", "Sports", "Exercise", "Personal Hygiene", "Nutrition", "Mental Wellbeing", "First Aid"]
+      }
+    ],
+    "learningOutcomes": [
+      "NCTB textbook-এর বিষয়গুলো বুঝতে পারবে।",
+      "গণিতের মৌলিক সমস্যা সমাধান করতে পারবে।",
+      "বাংলা ও ইংরেজিতে দক্ষতা বাড়বে।",
+      "বিজ্ঞান ও ICT-এর ভিত্তি তৈরি হবে।",
+      "বার্ষিক পরীক্ষার জন্য প্রস্তুত হতে পারবে।"
+    ],
+    "courseDetails": {
+      "duration": "10 Months",
+      "totalSubjects": 10,
+      "classDuration": "60 Minutes",
+      "classFormat": ["Live Class", "Recorded Class", "Practice Session"],
+      "schedule": {
+        "daysPerWeek": 5,
+        "classTime": "07:00 PM - 08:00 PM",
+        "timezone": "Asia/Dhaka"
+      },
+      "accessDuration": "12 Months"
+    },
+    "features": [
+      {"title": "Live Classes", "description": "অভিজ্ঞ শিক্ষকদের লাইভ ক্লাস।", "icon": "video"},
+      {"title": "Recorded Classes", "description": "যেকোনো সময় ক্লাস পুনরায় দেখার সুবিধা।", "icon": "play-circle"},
+      {"title": "Chapter-wise Exams", "description": "প্রতিটি অধ্যায়ের শেষে পরীক্ষা।", "icon": "clipboard-check"},
+      {"title": "Homework", "description": "প্রতিটি ক্লাসের পর অনুশীলনী।", "icon": "book-open"},
+      {"title": "Doubt Solving", "description": "শিক্ষার্থীদের প্রশ্নের উত্তর ও ব্যাখ্যা।", "icon": "message-circle"}
+    ],
+    "examination": {
+      "dailyQuiz": true,
+      "weeklyExam": true,
+      "monthlyExam": true,
+      "modelTests": 2,
+      "examTypes": ["MCQ", "Written", "Chapter-wise"],
+      "instantResult": true,
+      "performanceReport": true
+    },
+    "studyMaterials": ["Lecture Sheets", "Chapter Notes", "Practice Worksheets", "MCQ Bank", "Model Test Papers"],
+    "pricing": {
+      "currency": "BDT",
+      "regularPrice": 6000,
+      "discountPrice": 4500,
+      "discountPercentage": 25,
+      "paymentOptions": ["bKash", "Nagad", "Rocket", "Card"],
+      "installmentAvailable": true,
+      "installmentCount": 2
+    },
+    "enrollment": {
+      "status": "open",
+      "maximumStudents": 500,
+      "enrolledStudents": 0,
+      "requirements": ["Currently studying in Class 6", "Internet connection", "Smartphone or Computer"]
+    },
+    "reviews": {"averageRating": 4.8, "totalReviews": 0},
+    "certificate": {"available": true, "type": "Course Completion Certificate"},
+    "support": {"available": true, "channels": ["In-app Support", "Email"]},
+    "faqs": [
+      {"question": "সব বিষয় কি এই কোর্সে থাকবে?", "answer": "হ্যাঁ, তালিকাভুক্ত সকল বিষয়ের ক্লাস ও অনুশীলন থাকবে।"},
+      {"question": "লাইভ ক্লাস মিস করলে কী হবে?", "answer": "রেকর্ডেড ক্লাস দেখে নিতে পারবে।"}
+    ],
+    "tags": ["Class 6", "NCTB", "All Subjects", "Academic", "Online Batch"],
+    "isFeatured": true,
+    "isBestseller": false,
+    "isPublished": true
+  },
+  {
+    "id": "class_7_all_subjects",
+    "title": "Class 7 Complete Academic Course",
+    "slug": "class-7-all-subjects",
+    "subtitle": "সপ্তম শ্রেণির সকল বিষয়ের সম্পূর্ণ প্রস্তুতি",
+    "description": "সপ্তম শ্রেণির শিক্ষার্থীদের জন্য NCTB curriculum অনুযায়ী সকল মূল ও প্রয়োজনীয় সহায়ক বিষয়ের লাইভ ক্লাস, রেকর্ডিং, অনুশীলন এবং পরীক্ষা।",
+    "thumbnail": "https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=1200",
+    "category": "Academic",
+    "subCategory": "School Academic",
+    "level": "Secondary",
+    "class": "7",
+    "exam": "Annual Examination",
+    "batch": "Class 7 - 2027",
+    "group": "General",
+    "curriculum": "NCTB",
+    "medium": "Bangla",
+    "language": "Bangla",
+    "subjects": [
+      {
+        "id": "c7_bangla",
+        "name": "Bangla",
+        "nameBn": "বাংলা",
+        "papers": ["Bangla 1st Paper", "Bangla 2nd Paper"],
+        "topics": ["গদ্য", "পদ্য", "গল্প", "কবিতা", "শব্দার্থ", "ব্যাকরণ", "সন্ধি", "সমাস", "বাক্য", "অনুচ্ছেদ", "ভাবসম্প্রসারণ", "রচনা", "চিঠি ও দরখাস্ত"]
+      },
+      {
+        "id": "c7_english",
+        "name": "English",
+        "nameBn": "ইংরেজি",
+        "papers": ["English"],
+        "topics": ["Vocabulary", "Parts of Speech", "Tense", "Right Form of Verbs", "Articles", "Prepositions", "Voice", "Sentence Transformation", "Reading Comprehension", "Paragraph", "Email", "Application", "Story Writing"]
+      },
+      {
+        "id": "c7_math",
+        "name": "Mathematics",
+        "nameBn": "গণিত",
+        "papers": ["General Mathematics"],
+        "topics": ["Integers", "Fractions", "Decimals", "Ratio", "Percentage", "Profit and Loss", "Algebraic Expressions", "Simple Equations", "Geometry", "Triangles", "Angles", "Measurement", "Area", "Statistics"]
+      },
+      {
+        "id": "c7_science",
+        "name": "Science",
+        "nameBn": "বিজ্ঞান",
+        "papers": ["General Science"],
+        "topics": ["Living Organisms", "Plant Structure", "Animal Classification", "Human Body", "Nutrition", "Respiration", "Matter", "Atom and Molecule", "Force", "Motion", "Energy", "Electricity", "Light", "Environment"]
+      },
+      {
+        "id": "c7_ict",
+        "name": "ICT",
+        "nameBn": "তথ্য ও যোগাযোগ প্রযুক্তি",
+        "papers": ["ICT"],
+        "topics": ["Computer System", "Hardware and Software", "Operating System", "Word Processing", "Presentation", "Internet", "Digital Communication", "Information Security", "Cyber Safety"]
+      },
+      {
+        "id": "c7_bgs",
+        "name": "Bangladesh and Global Studies",
+        "nameBn": "বাংলাদেশ ও বিশ্বপরিচয়",
+        "papers": ["BGS"],
+        "topics": ["History of Bangladesh", "Liberation Movement", "Geography", "Climate", "Natural Resources", "Population", "Society", "Culture", "Government", "Citizenship", "Economy"]
+      },
+      {
+        "id": "c7_agriculture",
+        "name": "Agricultural Studies",
+        "nameBn": "কৃষিশিক্ষা",
+        "papers": ["Agricultural Studies"],
+        "topics": ["Agriculture in Bangladesh", "Soil Management", "Crop Cultivation", "Seed Preservation", "Fertilizers", "Pest Management", "Livestock", "Fisheries"]
+      },
+      {
+        "id": "c7_home_science",
+        "name": "Home Science",
+        "nameBn": "গার্হস্থ্য বিজ্ঞান",
+        "papers": ["Home Science"],
+        "topics": ["Family Management", "Nutrition", "Food Preparation", "Personal Hygiene", "Health", "Clothing", "Home Safety", "Child Development"]
+      },
+      {
+        "id": "c7_work_education",
+        "name": "Work and Life Oriented Education",
+        "nameBn": "কর্ম ও জীবনমুখী শিক্ষা",
+        "papers": ["Work Education"],
+        "topics": ["Practical Skills", "Teamwork", "Communication", "Problem Solving", "Career Awareness", "Creative Activities"]
+      },
+      {
+        "id": "c7_physical",
+        "name": "Physical Education and Health",
+        "nameBn": "শারীরিক শিক্ষা ও স্বাস্থ্য",
+        "papers": ["Physical Education"],
+        "topics": ["Physical Fitness", "Exercise", "Sports", "Health Education", "Nutrition", "Mental Health", "First Aid"]
+      }
+    ],
+    "learningOutcomes": ["সকল বিষয়ের মৌলিক ও উন্নত ধারণা তৈরি হবে।", "গণিত ও বিজ্ঞানের সমস্যা সমাধানে দক্ষতা বাড়বে।", "ভাষাগত দক্ষতা উন্নত হবে।", "বার্ষিক পরীক্ষার প্রস্তুতি সম্পন্ন হবে।"],
+    "courseDetails": {
+      "duration": "10 Months",
+      "totalSubjects": 10,
+      "classDuration": "60 Minutes",
+      "classFormat": ["Live Class", "Recorded Class", "Practice Session"],
+      "schedule": {"daysPerWeek": 5, "classTime": "07:00 PM - 08:00 PM", "timezone": "Asia/Dhaka"},
+      "accessDuration": "12 Months"
+    },
+    "features": [
+      {"title": "Live Classes", "description": "সরাসরি শিক্ষকের ক্লাস।", "icon": "video"},
+      {"title": "Recorded Classes", "description": "পুনরায় ক্লাস দেখার সুবিধা।", "icon": "play-circle"},
+      {"title": "Daily Practice", "description": "প্রতিদিনের অনুশীলন।", "icon": "book-open"},
+      {"title": "Weekly Exams", "description": "সাপ্তাহিক মূল্যায়ন।", "icon": "clipboard-check"},
+      {"title": "Doubt Solving", "description": "প্রশ্নের সমাধান।", "icon": "message-circle"}
+    ],
+    "examination": {
+      "dailyQuiz": true,
+      "weeklyExam": true,
+      "monthlyExam": true,
+      "modelTests": 2,
+      "examTypes": ["MCQ", "Written", "Chapter-wise"],
+      "instantResult": true,
+      "performanceReport": true
+    },
+    "studyMaterials": ["Lecture Sheets", "Chapter Notes", "Practice Worksheets", "MCQ Bank", "Model Test Papers"],
+    "pricing": {
+      "currency": "BDT",
+      "regularPrice": 6500,
+      "discountPrice": 5000,
+      "discountPercentage": 23,
+      "paymentOptions": ["bKash", "Nagad", "Rocket", "Card"],
+      "installmentAvailable": true,
+      "installmentCount": 2
+    },
+    "enrollment": {
+      "status": "open",
+      "maximumStudents": 500,
+      "enrolledStudents": 0,
+      "requirements": ["Currently studying in Class 7", "Internet connection", "Smartphone or Computer"]
+    },
+    "reviews": {"averageRating": 4.8, "totalReviews": 0},
+    "certificate": {"available": true, "type": "Course Completion Certificate"},
+    "support": {"available": true, "channels": ["In-app Support", "Email"]},
+    "faqs": [
+      {"question": "সকল বিষয় কি অন্তর্ভুক্ত?", "answer": "হ্যাঁ, course-এর subject list অনুযায়ী সকল বিষয় অন্তর্ভুক্ত।"},
+      {"question": "ক্লাস কি রেকর্ড করা থাকবে?", "answer": "হ্যাঁ, রেকর্ডেড ক্লাস পাওয়া যাবে।"}
+    ],
+    "tags": ["Class 7", "NCTB", "All Subjects", "Academic", "Online Batch"],
+    "isFeatured": false,
+    "isBestseller": false,
+    "isPublished": true
+  },
+  {
+    "id": "class_8_all_subjects",
+    "title": "Class 8 Complete Academic Course",
+    "slug": "class-8-all-subjects",
+    "subtitle": "অষ্টম শ্রেণির সকল বিষয়ের সম্পূর্ণ একাডেমিক প্রস্তুতি",
+    "description": "অষ্টম শ্রেণির সকল বিষয়ের পূর্ণাঙ্গ প্রস্তুতি, নিয়মিত লাইভ ক্লাস, রেকর্ডেড ভিডিও, অধ্যায়ভিত্তিক পরীক্ষা এবং পরবর্তী SSC প্রস্তুতির জন্য শক্তিশালী ভিত্তি তৈরি।",
+    "thumbnail": "https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1200",
+    "category": "Academic",
+    "subCategory": "School Academic",
+    "level": "Secondary",
+    "class": "8",
+    "exam": "Annual Examination",
+    "batch": "Class 8 - 2027",
+    "group": "General",
+    "curriculum": "NCTB",
+    "medium": "Bangla",
+    "language": "Bangla",
+    "subjects": [
+      {
+        "id": "c8_bangla",
+        "name": "Bangla",
+        "nameBn": "বাংলা",
+        "papers": ["Bangla 1st Paper", "Bangla 2nd Paper"],
+        "topics": ["গদ্য", "পদ্য", "সাহিত্য", "শব্দার্থ", "ব্যাকরণ", "সন্ধি", "সমাস", "কারক", "বাক্য", "ভাবসম্প্রসারণ", "সারাংশ", "প্রতিবেদন", "রচনা"]
+      },
+      {
+        "id": "c8_english",
+        "name": "English",
+        "nameBn": "ইংরেজি",
+        "papers": ["English"],
+        "topics": ["Reading Comprehension", "Vocabulary", "Tense", "Right Form of Verbs", "Voice", "Narration", "Preposition", "Articles", "Sentence Transformation", "Paragraph", "Composition", "Email", "Application", "Dialogue"]
+      },
+      {
+        "id": "c8_math",
+        "name": "Mathematics",
+        "nameBn": "গণিত",
+        "papers": ["General Mathematics"],
+        "topics": ["Number System", "Fractions", "Ratio and Proportion", "Percentage", "Profit and Loss", "Algebra", "Factorization", "Linear Equations", "Geometry", "Triangles", "Circles", "Mensuration", "Statistics"]
+      },
+      {
+        "id": "c8_science",
+        "name": "Science",
+        "nameBn": "বিজ্ঞান",
+        "papers": ["General Science"],
+        "topics": ["Classification of Living Organisms", "Cell", "Human Body", "Reproduction", "Heredity", "Chemical Elements", "Matter", "Force", "Energy", "Electricity", "Light", "Sound", "Environment"]
+      },
+      {
+        "id": "c8_ict",
+        "name": "ICT",
+        "nameBn": "তথ্য ও যোগাযোগ প্রযুক্তি",
+        "papers": ["ICT"],
+        "topics": ["Computer Architecture", "Hardware", "Software", "Operating System", "Word Processing", "Spreadsheet", "Internet", "Networking", "Digital Communication", "Cyber Security"]
+      },
+      {
+        "id": "c8_bgs",
+        "name": "Bangladesh and Global Studies",
+        "nameBn": "বাংলাদেশ ও বিশ্বপরিচয়",
+        "papers": ["BGS"],
+        "topics": ["Historical Background of Bangladesh", "Language Movement", "Liberation War", "Geography", "Population", "Economy", "Natural Resources", "Climate Change", "Government", "Citizenship", "International Relations"]
+      },
+      {
+        "id": "c8_agriculture",
+        "name": "Agricultural Studies",
+        "nameBn": "কৃষিশিক্ষা",
+        "papers": ["Agricultural Studies"],
+        "topics": ["Agricultural Resources", "Soil Fertility", "Crop Production", "Modern Farming", "Irrigation", "Pest Control", "Livestock", "Fisheries", "Agricultural Technology"]
+      },
+      {
+        "id": "c8_home_science",
+        "name": "Home Science",
+        "nameBn": "গার্হস্থ্য বিজ্ঞান",
+        "papers": ["Home Science"],
+        "topics": ["Family and Society", "Food and Nutrition", "Food Preservation", "Health and Hygiene", "Home Management", "Clothing", "Child Care"]
+      },
+      {
+        "id": "c8_work_education",
+        "name": "Work and Life Oriented Education",
+        "nameBn": "কর্ম ও জীবনমুখী শিক্ষা",
+        "papers": ["Work Education"],
+        "topics": ["Technical Skills", "Creative Work", "Communication", "Teamwork", "Career Planning", "Entrepreneurship"]
+      },
+      {
+        "id": "c8_physical",
+        "name": "Physical Education and Health",
+        "nameBn": "শারীরিক শিক্ষা ও স্বাস্থ্য",
+        "papers": ["Physical Education"],
+        "topics": ["Fitness", "Sports", "Exercise", "Nutrition", "Disease Prevention", "Mental Health", "First Aid"]
+      }
+    ],
+    "learningOutcomes": ["SSC পর্যায়ের পড়াশোনার ভিত্তি তৈরি হবে।", "গণিত ও বিজ্ঞানে দক্ষতা বাড়বে।", "বোর্ড পরীক্ষার উপযোগী প্রশ্ন সমাধান করতে পারবে।", "সকল বিষয়ে বার্ষিক পরীক্ষার প্রস্তুতি সম্পন্ন হবে।"],
+    "courseDetails": {
+      "duration": "10 Months",
+      "totalSubjects": 10,
+      "classDuration": "60-90 Minutes",
+      "classFormat": ["Live Class", "Recorded Class", "Revision Class"],
+      "schedule": {"daysPerWeek": 5, "classTime": "07:00 PM - 08:30 PM", "timezone": "Asia/Dhaka"},
+      "accessDuration": "12 Months"
+    },
+    "features": [
+      {"title": "Live Interactive Classes", "description": "বিষয়ভিত্তিক লাইভ ক্লাস।", "icon": "video"},
+      {"title": "Recorded Lessons", "description": "ক্লাসের রেকর্ডিং।", "icon": "play-circle"},
+      {"title": "Chapter-wise Practice", "description": "অধ্যায়ভিত্তিক অনুশীলন।", "icon": "book-open"},
+      {"title": "Monthly Exams", "description": "মাসিক মূল্যায়ন পরীক্ষা।", "icon": "clipboard-check"},
+      {"title": "SSC Foundation", "description": "SSC-এর জন্য আগাম প্রস্তুতি।", "icon": "graduation-cap"}
+    ],
+    "examination": {
+      "dailyQuiz": true,
+      "weeklyExam": true,
+      "monthlyExam": true,
+      "modelTests": 3,
+      "examTypes": ["MCQ", "Written", "Chapter-wise", "Full Syllabus"],
+      "instantResult": true,
+      "performanceReport": true
+    },
+    "studyMaterials": ["Lecture Sheets", "Chapter Notes", "Board Pattern Questions", "MCQ Bank", "Model Test Papers"],
+    "pricing": {
+      "currency": "BDT",
+      "regularPrice": 7000,
+      "discountPrice": 5500,
+      "discountPercentage": 21,
+      "paymentOptions": ["bKash", "Nagad", "Rocket", "Card"],
+      "installmentAvailable": true,
+      "installmentCount": 2
+    },
+    "enrollment": {
+      "status": "open",
+      "maximumStudents": 500,
+      "enrolledStudents": 0,
+      "requirements": ["Currently studying in Class 8", "Internet connection", "Smartphone or Computer"]
+    },
+    "reviews": {"averageRating": 4.9, "totalReviews": 0},
+    "certificate": {"available": true, "type": "Course Completion Certificate"},
+    "support": {"available": true, "channels": ["In-app Support", "Email"]},
+    "faqs": [
+      {"question": "এই কোর্স কি SSC প্রস্তুতিতে সাহায্য করবে?", "answer": "হ্যাঁ, মৌলিক ধারণা এবং বিষয়ভিত্তিক প্রস্তুতির মাধ্যমে SSC-এর ভিত্তি তৈরি করবে।"},
+      {"question": "সব ক্লাস কি রেকর্ড করা থাকবে?", "answer": "হ্যাঁ, নির্ধারিত access period পর্যন্ত রেকর্ডিং পাওয়া যাবে।"}
+    ],
+    "tags": ["Class 8", "NCTB", "All Subjects", "SSC Foundation", "Online Batch"],
+    "isFeatured": true,
+    "isBestseller": true,
+    "isPublished": true
+  },
+  {
+    "id": "ssc_science_2028",
+    "title": "SSC Science Complete Preparation Course",
+    "slug": "ssc-science-complete-preparation",
+    "subtitle": "নবম-দশম শ্রেণির বিজ্ঞান বিভাগের সকল বিষয়ের পূর্ণাঙ্গ প্রস্তুতি",
+    "description": "SSC বিজ্ঞান বিভাগের শিক্ষার্থীদের জন্য বাংলা, ইংরেজি, গণিত, উচ্চতর গণিত, পদার্থবিজ্ঞান, রসায়ন, জীববিজ্ঞান, ICT এবং বাংলাদেশ ও বিশ্বপরিচয়ের সম্পূর্ণ প্রস্তুতি।",
+    "thumbnail": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=1200",
+    "category": "Academic",
+    "subCategory": "SSC Preparation",
+    "level": "Secondary",
+    "class": "9-10",
+    "exam": "SSC",
+    "batch": "SSC 2028",
+    "group": "Science",
+    "curriculum": "NCTB",
+    "medium": "Bangla",
+    "language": "Bangla",
+    "subjects": [
+      {
+        "id": "ssc_sci_bangla",
+        "name": "Bangla",
+        "nameBn": "বাংলা",
+        "papers": ["Bangla 1st Paper", "Bangla 2nd Paper"],
+        "topics": ["গদ্য", "পদ্য", "সাহিত্য", "শব্দার্থ", "ব্যাকরণ", "সন্ধি", "সমাস", "কারক", "বাক্য", "সৃজনশীল প্রশ্ন", "ভাবসম্প্রসারণ", "সারাংশ", "রচনা", "প্রতিবেদন"]
+      },
+      {
+        "id": "ssc_sci_english",
+        "name": "English",
+        "nameBn": "ইংরেজি",
+        "papers": ["English 1st Paper", "English 2nd Paper"],
+        "topics": ["Seen Passage", "Unseen Passage", "Information Transfer", "Summary", "Matching", "Rearranging", "Tense", "Right Form of Verbs", "Voice", "Narration", "Preposition", "Articles", "Transformation", "Paragraph", "Composition", "Email", "Application"]
+      },
+      {
+        "id": "ssc_sci_math",
+        "name": "General Mathematics",
+        "nameBn": "সাধারণ গণিত",
+        "papers": ["General Mathematics"],
+        "topics": ["Real Numbers", "Sets and Functions", "Algebraic Expressions", "Indices and Logarithms", "Equations", "Geometry", "Circle", "Trigonometry", "Mensuration", "Statistics", "Probability"]
+      },
+      {
+        "id": "ssc_sci_hmath",
+        "name": "Higher Mathematics",
+        "nameBn": "উচ্চতর গণিত",
+        "papers": ["Higher Mathematics"],
+        "topics": ["Set and Function", "Algebra", "Polynomial", "Binomial Expansion", "Sequence and Series", "Geometry", "Coordinate Geometry", "Trigonometry", "Differentiation", "Integration", "Probability"]
+      },
+      {
+        "id": "ssc_sci_physics",
+        "name": "Physics",
+        "nameBn": "পদার্থবিজ্ঞান",
+        "papers": ["Physics"],
+        "topics": ["Physical Quantities", "Measurement", "Motion", "Force", "Work", "Energy", "Power", "States of Matter", "Waves", "Sound", "Light", "Electricity", "Magnetism", "Modern Physics"]
+      },
+      {
+        "id": "ssc_sci_chemistry",
+        "name": "Chemistry",
+        "nameBn": "রসায়ন",
+        "papers": ["Chemistry"],
+        "topics": ["Concept of Chemistry", "States of Matter", "Structure of Matter", "Periodic Table", "Chemical Bond", "Mole Concept", "Chemical Reactions", "Acids and Bases", "Metals and Non-metals", "Organic Chemistry", "Chemical Industry"]
+      },
+      {
+        "id": "ssc_sci_biology",
+        "name": "Biology",
+        "nameBn": "জীববিজ্ঞান",
+        "papers": ["Biology"],
+        "topics": ["Cell and Tissue", "Cell Division", "Cell Chemistry", "Photosynthesis", "Respiration", "Reproduction", "Genetics", "Evolution", "Human Physiology", "Plant Physiology", "Environment", "Biotechnology"]
+      },
+      {
+        "id": "ssc_sci_ict",
+        "name": "ICT",
+        "nameBn": "তথ্য ও যোগাযোগ প্রযুক্তি",
+        "papers": ["ICT"],
+        "topics": ["ICT Concepts", "Computer Systems", "Number Systems", "Digital Devices", "Internet", "Networking", "Web Concepts", "Cyber Security", "Programming Basics"]
+      },
+      {
+        "id": "ssc_sci_bgs",
+        "name": "Bangladesh and Global Studies",
+        "nameBn": "বাংলাদেশ ও বিশ্বপরিচয়",
+        "papers": ["BGS"],
+        "topics": ["History of Bangladesh", "Language Movement", "Liberation War", "Constitution", "Government", "Citizenship", "Geography", "Climate", "Population", "Economy", "Natural Resources", "Global Relations"]
+      }
+    ],
+    "learningOutcomes": ["SSC বিজ্ঞান বিভাগের পূর্ণাঙ্গ প্রস্তুতি।", "গাণিতিক সমস্যা সমাধানে দক্ষতা।", "Physics ও Chemistry-এর সূত্র ও প্রয়োগ বোঝা।", "Biology-এর গুরুত্বপূর্ণ ধারণা আয়ত্ত করা।", "বোর্ড পরীক্ষার CQ ও MCQ সমাধান।"],
+    "courseDetails": {
+      "duration": "24 Months",
+      "totalSubjects": 9,
+      "classDuration": "60-90 Minutes",
+      "classFormat": ["Live Class", "Recorded Class", "Problem Solving", "Revision Class"],
+      "schedule": {"daysPerWeek": 6, "classTime": "06:30 PM - 09:30 PM", "timezone": "Asia/Dhaka"},
+      "accessDuration": "Until SSC Examination"
+    },
+    "features": [
+      {"title": "Live Academic Classes", "description": "সকল বিষয়ের নিয়মিত লাইভ ক্লাস।", "icon": "video"},
+      {"title": "Board Question Analysis", "description": "পূর্ববর্তী বোর্ড প্রশ্নের বিশ্লেষণ।", "icon": "file-text"},
+      {"title": "Daily Homework", "description": "প্রতিটি ক্লাসের পর অনুশীলন।", "icon": "book-open"},
+      {"title": "AI Doubt Solver", "description": "গণিত ও বিজ্ঞানের প্রশ্ন সমাধানে AI সহায়তা।", "icon": "bot"},
+      {"title": "Model Tests", "description": "SSC পরীক্ষার মতো পূর্ণাঙ্গ মডেল টেস্ট।", "icon": "clipboard-check"},
+      {"title": "Parent Progress Report", "description": "শিক্ষার্থীর অগ্রগতি রিপোর্ট।", "icon": "chart-no-axes-combined"}
+    ],
+    "examination": {
+      "dailyQuiz": true,
+      "weeklyExam": true,
+      "monthlyExam": true,
+      "modelTests": 10,
+      "examTypes": ["MCQ", "CQ", "Written", "Chapter-wise", "Half Yearly", "Annual", "Full Syllabus"],
+      "instantResult": true,
+      "answerExplanation": true,
+      "performanceReport": true,
+      "leaderboard": true
+    },
+    "studyMaterials": ["Digital Lecture Sheets", "Chapter-wise Notes", "Formula Sheets", "Board Questions", "MCQ Bank", "CQ Practice", "Model Tests"],
+    "pricing": {
+      "currency": "BDT",
+      "regularPrice": 30000,
+      "discountPrice": 25000,
+      "discountPercentage": 17,
+      "paymentOptions": ["bKash", "Nagad", "Rocket", "Debit Card", "Credit Card"],
+      "installmentAvailable": true,
+      "installmentCount": 4
+    },
+    "enrollment": {
+      "status": "open",
+      "maximumStudents": 500,
+      "enrolledStudents": 0,
+      "requirements": ["Class 9 or 10 Science Student", "Internet connection", "Smartphone or Computer"]
+    },
+    "reviews": {"averageRating": 4.9, "totalReviews": 0},
+    "certificate": {"available": true, "type": "Course Completion Certificate"},
+    "support": {"available": true, "channels": ["In-app Support", "Email", "WhatsApp"]},
+    "faqs": [
+      {"question": "এই কোর্সে কি উচ্চতর গণিত থাকবে?", "answer": "হ্যাঁ, উচ্চতর গণিত আলাদা বিষয় হিসেবে অন্তর্ভুক্ত।"},
+      {"question": "বোর্ড প্রশ্নের সমাধান থাকবে?", "answer": "হ্যাঁ, অধ্যায়ভিত্তিক বোর্ড প্রশ্ন বিশ্লেষণ ও সমাধান থাকবে।"},
+      {"question": "লাইভ ক্লাস মিস করলে কী হবে?", "answer": "রেকর্ডেড ক্লাস থেকে দেখে নিতে পারবে।"}
+    ],
+    "tags": ["SSC", "SSC 2028", "Science", "Class 9", "Class 10", "NCTB"],
+    "isFeatured": true,
+    "isBestseller": true,
+    "isPublished": true
+  },
+  {
+    "id": "ssc_humanities_2028",
+    "title": "SSC Humanities Complete Preparation Course",
+    "slug": "ssc-humanities-complete-preparation",
+    "subtitle": "SSC মানবিক বিভাগের সকল বিষয়ের পূর্ণাঙ্গ প্রস্তুতি",
+    "description": "মানবিক বিভাগের শিক্ষার্থীদের জন্য বাংলা, ইংরেজি, গণিত, সাধারণ বিজ্ঞান, ICT, বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা, ভূগোল ও পরিবেশ, পৌরনীতি এবং অর্থনীতির পূর্ণাঙ্গ প্রস্তুতি।",
+    "thumbnail": "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=1200",
+    "category": "Academic",
+    "subCategory": "SSC Preparation",
+    "level": "Secondary",
+    "class": "9-10",
+    "exam": "SSC",
+    "batch": "SSC 2028",
+    "group": "Humanities",
+    "curriculum": "NCTB",
+    "medium": "Bangla",
+    "language": "Bangla",
+    "subjects": [
+      {
+        "id": "ssc_hum_bangla",
+        "name": "Bangla",
+        "nameBn": "বাংলা",
+        "papers": ["Bangla 1st Paper", "Bangla 2nd Paper"],
+        "topics": ["গদ্য", "পদ্য", "সাহিত্য", "ব্যাকরণ", "সন্ধি", "সমাস", "কারক", "বাক্য", "ভাবসম্প্রসারণ", "সারাংশ", "রচনা", "প্রতিবেদন"]
+      },
+      {
+        "id": "ssc_hum_english",
+        "name": "English",
+        "nameBn": "ইংরেজি",
+        "papers": ["English 1st Paper", "English 2nd Paper"],
+        "topics": ["Reading Comprehension", "Vocabulary", "Tense", "Right Form of Verbs", "Voice", "Narration", "Preposition", "Articles", "Transformation", "Paragraph", "Composition", "Email", "Application"]
+      },
+      {
+        "id": "ssc_hum_math",
+        "name": "General Mathematics",
+        "nameBn": "সাধারণ গণিত",
+        "papers": ["General Mathematics"],
+        "topics": ["Real Numbers", "Algebra", "Sets", "Equations", "Geometry", "Mensuration", "Trigonometry", "Statistics", "Probability"]
+      },
+      {
+        "id": "ssc_hum_science",
+        "name": "General Science",
+        "nameBn": "সাধারণ বিজ্ঞান",
+        "papers": ["General Science"],
+        "topics": ["Human Body", "Health and Nutrition", "Living Organisms", "Environment", "Matter", "Energy", "Force", "Electricity", "Technology", "Natural Resources"]
+      },
+      {
+        "id": "ssc_hum_ict",
+        "name": "ICT",
+        "nameBn": "তথ্য ও যোগাযোগ প্রযুক্তি",
+        "papers": ["ICT"],
+        "topics": ["ICT Concepts", "Computer Fundamentals", "Number Systems", "Internet", "Networking", "Digital Communication", "Cyber Security", "Programming Basics"]
+      },
+      {
+        "id": "ssc_hum_history",
+        "name": "History of Bangladesh and World Civilization",
+        "nameBn": "বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা",
+        "papers": ["History"],
+        "topics": ["Ancient Bengal", "Medieval Bengal", "British Rule", "Language Movement", "Liberation War", "World Civilizations", "Historical Events", "Historical Personalities"]
+      },
+      {
+        "id": "ssc_hum_geography",
+        "name": "Geography and Environment",
+        "nameBn": "ভূগোল ও পরিবেশ",
+        "papers": ["Geography"],
+        "topics": ["Earth Structure", "Maps", "Climate", "Weather", "Rivers", "Natural Resources", "Population", "Environment", "Disasters", "Bangladesh Geography"]
+      },
+      {
+        "id": "ssc_hum_civics",
+        "name": "Civics and Citizenship",
+        "nameBn": "পৌরনীতি ও নাগরিকতা",
+        "papers": ["Civics"],
+        "topics": ["State", "Government", "Democracy", "Constitution", "Citizenship", "Fundamental Rights", "Election", "Local Government", "International Organizations"]
+      },
+      {
+        "id": "ssc_hum_economics",
+        "name": "Economics",
+        "nameBn": "অর্থনীতি",
+        "papers": ["Economics"],
+        "topics": ["Basic Economics", "Demand", "Supply", "Production", "Consumption", "Market", "Money", "Banking", "National Income", "Bangladesh Economy"]
+      }
+    ],
+    "learningOutcomes": ["মানবিক বিভাগের বিষয়গুলোতে পূর্ণাঙ্গ ধারণা তৈরি হবে।", "ইতিহাস ও সামাজিক বিজ্ঞানের বিশ্লেষণী দক্ষতা বাড়বে।", "গণিত ও বিজ্ঞানের মৌলিক প্রস্তুতি সম্পন্ন হবে।", "SSC বোর্ড পরীক্ষার CQ ও MCQ প্রস্তুতি হবে।"],
+    "courseDetails": {
+      "duration": "24 Months",
+      "totalSubjects": 9,
+      "classDuration": "60-90 Minutes",
+      "classFormat": ["Live Class", "Recorded Class", "Revision Class"],
+      "schedule": {"daysPerWeek": 6, "classTime": "06:30 PM - 09:30 PM", "timezone": "Asia/Dhaka"},
+      "accessDuration": "Until SSC Examination"
+    },
+    "features": [
+      {"title": "Live Classes", "description": "সকল বিষয়ের নিয়মিত ক্লাস।", "icon": "video"},
+      {"title": "Board Question Analysis", "description": "বোর্ড প্রশ্ন বিশ্লেষণ।", "icon": "file-text"},
+      {"title": "Daily MCQ Practice", "description": "নিয়মিত MCQ পরীক্ষা।", "icon": "clipboard-check"},
+      {"title": "Written Exam", "description": "সৃজনশীল প্রশ্নের লিখিত পরীক্ষা।", "icon": "book-open"},
+      {"title": "AI Doubt Support", "description": "প্রশ্ন সমাধানে সহায়তা।", "icon": "bot"}
+    ],
+    "examination": {
+      "dailyQuiz": true,
+      "weeklyExam": true,
+      "monthlyExam": true,
+      "modelTests": 10,
+      "examTypes": ["MCQ", "CQ", "Written", "Chapter-wise", "Full Syllabus"],
+      "instantResult": true,
+      "performanceReport": true,
+      "leaderboard": true
+    },
+    "studyMaterials": ["Lecture Sheets", "History Notes", "Geography Maps", "Question Bank", "Board Questions", "Model Tests"],
+    "pricing": {
+      "currency": "BDT",
+      "regularPrice": 18000,
+      "discountPrice": 14000,
+      "discountPercentage": 22,
+      "paymentOptions": ["bKash", "Nagad", "Rocket", "Card"],
+      "installmentAvailable": true,
+      "installmentCount": 4
+    },
+    "enrollment": {
+      "status": "open",
+      "maximumStudents": 500,
+      "enrolledStudents": 0,
+      "requirements": ["Class 9 or 10 Humanities Student", "Internet connection", "Smartphone or Computer"]
+    },
+    "reviews": {"averageRating": 4.8, "totalReviews": 0},
+    "certificate": {"available": true, "type": "Course Completion Certificate"},
+    "support": {"available": true, "channels": ["In-app Support", "Email", "WhatsApp"]},
+    "faqs": [
+      {"question": "মানবিক বিভাগের সব বিষয় কি থাকবে?", "answer": "হ্যাঁ, তালিকাভুক্ত সকল বিষয় অন্তর্ভুক্ত।"},
+      {"question": "বোর্ড পরীক্ষার মডেল টেস্ট থাকবে?", "answer": "হ্যাঁ, পূর্ণাঙ্গ মডেল টেস্ট থাকবে।"}
+    ],
+    "tags": ["SSC", "Humanities", "Arts", "Class 9", "Class 10", "NCTB"],
+    "isFeatured": true,
+    "isBestseller": false,
+    "isPublished": true
+  },
+  {
+    "id": "ssc_commerce_2028",
+    "title": "SSC Business Studies Complete Preparation Course",
+    "slug": "ssc-business-studies-complete-preparation",
+    "subtitle": "SSC ব্যবসায় শিক্ষা বিভাগের সকল বিষয়ের পূর্ণাঙ্গ প্রস্তুতি",
+    "description": "ব্যবসায় শিক্ষা বিভাগের শিক্ষার্থীদের জন্য বাংলা, ইংরেজি, সাধারণ গণিত, সাধারণ বিজ্ঞান, ICT, হিসাববিজ্ঞান, ফিন্যান্স ও ব্যাংকিং এবং ব্যবসায় উদ্যোগসহ প্রয়োজনীয় বিষয়ের পূর্ণাঙ্গ প্রস্তুতি।",
+    "thumbnail": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200",
+    "category": "Academic",
+    "subCategory": "SSC Preparation",
+    "level": "Secondary",
+    "class": "9-10",
+    "exam": "SSC",
+    "batch": "SSC 2028",
+    "group": "Business Studies",
+    "curriculum": "NCTB",
+    "medium": "Bangla",
+    "language": "Bangla",
+    "subjects": [
+      {
+        "id": "ssc_com_bangla",
+        "name": "Bangla",
+        "nameBn": "বাংলা",
+        "papers": ["Bangla 1st Paper", "Bangla 2nd Paper"],
+        "topics": ["গদ্য", "পদ্য", "সাহিত্য", "ব্যাকরণ", "সন্ধি", "সমাস", "কারক", "বাক্য", "সারাংশ", "ভাবসম্প্রসারণ", "রচনা"]
+      },
+      {
+        "id": "ssc_com_english",
+        "name": "English",
+        "nameBn": "ইংরেজি",
+        "papers": ["English 1st Paper", "English 2nd Paper"],
+        "topics": ["Reading Comprehension", "Vocabulary", "Grammar", "Tense", "Voice", "Narration", "Preposition", "Articles", "Paragraph", "Composition", "Email", "Application"]
+      },
+      {
+        "id": "ssc_com_math",
+        "name": "General Mathematics",
+        "nameBn": "সাধারণ গণিত",
+        "papers": ["General Mathematics"],
+        "topics": ["Real Numbers", "Algebra", "Equations", "Ratio", "Percentage", "Geometry", "Trigonometry", "Mensuration", "Statistics"]
+      },
+      {
+        "id": "ssc_com_science",
+        "name": "General Science",
+        "nameBn": "সাধারণ বিজ্ঞান",
+        "papers": ["General Science"],
+        "topics": ["Human Body", "Health", "Nutrition", "Environment", "Matter", "Force", "Energy", "Electricity", "Technology"]
+      },
+      {
+        "id": "ssc_com_ict",
+        "name": "ICT",
+        "nameBn": "তথ্য ও যোগাযোগ প্রযুক্তি",
+        "papers": ["ICT"],
+        "topics": ["Computer Fundamentals", "Hardware", "Software", "Number Systems", "Internet", "Networking", "Digital Communication", "Cyber Security"]
+      },
+      {
+        "id": "ssc_com_accounting",
+        "name": "Accounting",
+        "nameBn": "হিসাববিজ্ঞান",
+        "papers": ["Accounting"],
+        "topics": ["Introduction to Accounting", "Transactions", "Accounting Equation", "Journal", "Ledger", "Trial Balance", "Cash Book", "Financial Statements", "Depreciation", "Bank Reconciliation"]
+      },
+      {
+        "id": "ssc_com_finance",
+        "name": "Finance and Banking",
+        "nameBn": "ফিন্যান্স ও ব্যাংকিং",
+        "papers": ["Finance and Banking"],
+        "topics": ["Introduction to Finance", "Money", "Banking System", "Central Bank", "Commercial Bank", "Savings", "Investment", "Financial Institutions", "Insurance"]
+      },
+      {
+        "id": "ssc_com_entrepreneurship",
+        "name": "Business Entrepreneurship",
+        "nameBn": "ব্যবসায় উদ্যোগ",
+        "papers": ["Business Entrepreneurship"],
+        "topics": ["Entrepreneurship", "Business Idea", "Business Planning", "Business Ownership", "Marketing", "Business Environment", "Small Business", "Management"]
+      }
+    ],
+    "learningOutcomes": ["হিসাববিজ্ঞানের মৌলিক ধারণা তৈরি হবে।", "ব্যবসা ও অর্থনীতির ভিত্তি বুঝতে পারবে।", "Financial calculation করতে পারবে।", "SSC ব্যবসায় শিক্ষা বিভাগের প্রস্তুতি সম্পন্ন হবে।"],
+    "courseDetails": {
+      "duration": "24 Months",
+      "totalSubjects": 8,
+      "classDuration": "60-90 Minutes",
+      "classFormat": ["Live Class", "Recorded Class", "Problem Solving", "Revision Class"],
+      "schedule": {"daysPerWeek": 6, "classTime": "06:30 PM - 09:30 PM", "timezone": "Asia/Dhaka"},
+      "accessDuration": "Until SSC Examination"
+    },
+    "features": [
+      {"title": "Live Classes", "description": "সকল বিষয়ের লাইভ ক্লাস।", "icon": "video"},
+      {"title": "Accounting Practice", "description": "হিসাববিজ্ঞানের নিয়মিত সমস্যা সমাধান।", "icon": "calculator"},
+      {"title": "Business Case Studies", "description": "বাস্তব ব্যবসার উদাহরণ বিশ্লেষণ।", "icon": "briefcase-business"},
+      {"title": "Chapter-wise Exams", "description": "অধ্যায়ভিত্তিক পরীক্ষা।", "icon": "clipboard-check"},
+      {"title": "Board Preparation", "description": "বোর্ড পরীক্ষার প্রশ্ন অনুশীলন।", "icon": "graduation-cap"}
+    ],
+    "examination": {
+      "dailyQuiz": true,
+      "weeklyExam": true,
+      "monthlyExam": true,
+      "modelTests": 10,
+      "examTypes": ["MCQ", "CQ", "Written", "Accounting Problems", "Full Syllabus"],
+      "instantResult": true,
+      "performanceReport": true,
+      "leaderboard": true
+    },
+    "studyMaterials": ["Lecture Sheets", "Accounting Worksheets", "Formula Sheets", "Question Bank", "Board Questions", "Model Tests"],
+    "pricing": {
+      "currency": "BDT",
+      "regularPrice": 18000,
+      "discountPrice": 14000,
+      "discountPercentage": 22,
+      "paymentOptions": ["bKash", "Nagad", "Rocket", "Card"],
+      "installmentAvailable": true,
+      "installmentCount": 4
+    },
+    "enrollment": {
+      "status": "open",
+      "maximumStudents": 500,
+      "enrolledStudents": 0,
+      "requirements": ["Class 9 or 10 Business Studies Student", "Internet connection", "Smartphone or Computer"]
+    },
+    "reviews": {"averageRating": 4.8, "totalReviews": 0},
+    "certificate": {"available": true, "type": "Course Completion Certificate"},
+    "support": {"available": true, "channels": ["In-app Support", "Email", "WhatsApp"]},
+    "faqs": [
+      {"question": "হিসাববিজ্ঞান কি একদম শুরু থেকে শেখানো হবে?", "answer": "হ্যাঁ, মৌলিক ধারণা থেকে শুরু করে সমস্যা সমাধান পর্যন্ত শেখানো হবে।"},
+      {"question": "সব ব্যবসায় শিক্ষা বিষয় থাকবে?", "answer": "হ্যাঁ, তালিকাভুক্ত সকল বিষয় থাকবে।"}
+    ],
+    "tags": ["SSC", "Commerce", "Business Studies", "Accounting", "Class 9", "Class 10"],
+    "isFeatured": true,
+    "isBestseller": false,
+    "isPublished": true
+  },
+  {
+    "id": "hsc_science_2028",
+    "title": "HSC Science Complete Preparation Course",
+    "slug": "hsc-science-complete-preparation",
+    "subtitle": "একাদশ-দ্বাদশ শ্রেণির বিজ্ঞান বিভাগের সম্পূর্ণ প্রস্তুতি",
+    "description": "HSC বিজ্ঞান বিভাগের শিক্ষার্থীদের জন্য পদার্থবিজ্ঞান, রসায়ন, জীববিজ্ঞান, উচ্চতর গণিত, বাংলা, ইংরেজি ও ICT-এর পূর্ণাঙ্গ একাডেমিক প্রস্তুতি।",
+    "thumbnail": "https://images.unsplash.com/photo-1532619675605-1ede6c2ed2b0?w=1200",
+    "category": "Academic",
+    "subCategory": "HSC Preparation",
+    "level": "Higher Secondary",
+    "class": "11-12",
+    "exam": "HSC",
+    "batch": "HSC 2028",
+    "group": "Science",
+    "curriculum": "NCTB",
+    "medium": "Bangla",
+    "language": "Bangla",
+    "subjects": [
+      {
+        "id": "hsc_sci_bangla",
+        "name": "Bangla",
+        "nameBn": "বাংলা",
+        "papers": ["Bangla 1st Paper", "Bangla 2nd Paper"],
+        "topics": ["গদ্য", "পদ্য", "নাটক", "উপন্যাস", "বাংলা ব্যাকরণ", "ধ্বনি", "শব্দ", "বাক্য", "বানান", "সারাংশ", "ভাবসম্প্রসারণ", "প্রতিবেদন", "আবেদনপত্র"]
+      },
+      {
+        "id": "hsc_sci_english",
+        "name": "English",
+        "nameBn": "ইংরেজি",
+        "papers": ["English 1st Paper", "English 2nd Paper"],
+        "topics": ["Reading Comprehension", "Information Transfer", "Summary", "Flow Chart", "Cloze Test", "Vocabulary", "Grammar", "Tense", "Preposition", "Voice", "Narration", "Modifiers", "Connectors", "Paragraph", "Composition", "Email", "Report Writing"]
+      },
+      {
+        "id": "hsc_sci_physics",
+        "name": "Physics",
+        "nameBn": "পদার্থবিজ্ঞান",
+        "papers": ["Physics 1st Paper", "Physics 2nd Paper"],
+        "topics": ["Vector", "Dynamics", "Newtonian Mechanics", "Work and Energy", "Gravitation", "Properties of Matter", "Periodic Motion", "Waves", "Ideal Gas", "Thermodynamics", "Electrostatics", "Current Electricity", "Magnetism", "Electromagnetic Induction", "Optics", "Modern Physics", "Semiconductor"]
+      },
+      {
+        "id": "hsc_sci_chemistry",
+        "name": "Chemistry",
+        "nameBn": "রসায়ন",
+        "papers": ["Chemistry 1st Paper", "Chemistry 2nd Paper"],
+        "topics": ["Laboratory Safety", "Qualitative Chemistry", "Periodic Properties", "Chemical Bonding", "Chemical Changes", "Environmental Chemistry", "Organic Chemistry", "Hydrocarbons", "Alcohols", "Aldehydes", "Carboxylic Acids", "Quantitative Chemistry", "Electrochemistry", "Economic Chemistry"]
+      },
+      {
+        "id": "hsc_sci_biology",
+        "name": "Biology",
+        "nameBn": "জীববিজ্ঞান",
+        "papers": ["Biology 1st Paper", "Biology 2nd Paper"],
+        "topics": ["Cell Structure", "Cell Division", "Cell Chemistry", "Microorganisms", "Algae and Fungi", "Bryophytes", "Pteridophytes", "Gymnosperms", "Angiosperms", "Plant Physiology", "Digestion", "Blood Circulation", "Respiration", "Excretion", "Nervous System", "Reproduction", "Genetics", "Evolution", "Ecology", "Biotechnology"]
+      },
+      {
+        "id": "hsc_sci_hmath",
+        "name": "Higher Mathematics",
+        "nameBn": "উচ্চতর গণিত",
+        "papers": ["Higher Mathematics 1st Paper", "Higher Mathematics 2nd Paper"],
+        "topics": ["Matrices", "Determinants", "Vectors", "Straight Lines", "Circle", "Conics", "Trigonometry", "Functions", "Differentiation", "Integration", "Complex Numbers", "Polynomials", "Binomial Expansion", "Statics", "Dynamics", "Probability"]
+      },
+      {
+        "id": "hsc_sci_ict",
+        "name": "ICT",
+        "nameBn": "তথ্য ও যোগাযোগ প্রযুক্তি",
+        "papers": ["ICT"],
+        "topics": ["World and Bangladesh Perspective", "Communication Systems", "Number Systems", "Digital Devices", "Web Design", "HTML", "Programming Concepts", "C Programming Basics", "Database Management", "Networking", "Cyber Security"]
+      }
+    ],
+    "learningOutcomes": ["HSC বিজ্ঞান বিভাগের পূর্ণাঙ্গ প্রস্তুতি।", "Physics ও Chemistry-এর গাণিতিক সমস্যা সমাধান।", "Biology-এর গুরুত্বপূর্ণ বিষয় আয়ত্ত।", "Higher Mathematics-এর advanced problem solving।", "বোর্ড পরীক্ষার CQ ও MCQ প্রস্তুতি।"],
+    "courseDetails": {
+      "duration": "24 Months",
+      "totalSubjects": 7,
+      "classDuration": "75-120 Minutes",
+      "classFormat": ["Live Class", "Recorded Class", "Problem Solving", "Board Question Analysis", "Revision Class"],
+      "schedule": {"daysPerWeek": 6, "classTime": "06:30 PM - 09:30 PM", "timezone": "Asia/Dhaka"},
+      "accessDuration": "Until HSC Examination"
+    },
+    "features": [
+      {"title": "Advanced Live Classes", "description": "বিশ্ববিদ্যালয় পর্যায়ের প্রস্তুতির ভিত্তি তৈরি করে এমন বিস্তারিত ক্লাস।", "icon": "video"},
+      {"title": "Numerical Problem Solving", "description": "Physics, Chemistry ও Mathematics-এর গাণিতিক সমস্যা সমাধান।", "icon": "calculator"},
+      {"title": "Board Question Analysis", "description": "বিগত বছরের HSC বোর্ড প্রশ্ন বিশ্লেষণ।", "icon": "file-text"},
+      {"title": "AI Doubt Solver", "description": "জটিল প্রশ্নের সমাধানে AI সহায়তা।", "icon": "bot"},
+      {"title": "Model Tests", "description": "পূর্ণাঙ্গ HSC মডেল টেস্ট।", "icon": "clipboard-check"},
+      {"title": "Admission Foundation", "description": "বিশ্ববিদ্যালয় ভর্তি প্রস্তুতির প্রাথমিক ভিত্তি।", "icon": "graduation-cap"}
+    ],
+    "examination": {
+      "dailyQuiz": true,
+      "weeklyExam": true,
+      "monthlyExam": true,
+      "modelTests": 12,
+      "examTypes": ["MCQ", "CQ", "Written", "Numerical", "Chapter-wise", "Full Syllabus"],
+      "instantResult": true,
+      "answerExplanation": true,
+      "performanceReport": true,
+      "leaderboard": true
+    },
+    "studyMaterials": ["Lecture Sheets", "Chapter Notes", "Formula Sheets", "Board Question Bank", "CQ Solutions", "MCQ Bank", "Model Tests"],
+    "pricing": {
+      "currency": "BDT",
+      "regularPrice": 30000,
+      "discountPrice": 24000,
+      "discountPercentage": 20,
+      "paymentOptions": ["bKash", "Nagad", "Rocket", "Debit Card", "Credit Card"],
+      "installmentAvailable": true,
+      "installmentCount": 4
+    },
+    "enrollment": {
+      "status": "open",
+      "maximumStudents": 500,
+      "enrolledStudents": 0,
+      "requirements": ["HSC Science Student", "Internet connection", "Smartphone or Computer"]
+    },
+    "reviews": {"averageRating": 4.9, "totalReviews": 0},
+    "certificate": {"available": true, "type": "Course Completion Certificate"},
+    "support": {"available": true, "channels": ["In-app Support", "Email", "WhatsApp"]},
+    "faqs": [
+      {"question": "Physics ও Chemistry-এর numerical শেখানো হবে?", "answer": "হ্যাঁ, বিষয়ভিত্তিক গাণিতিক সমস্যা সমাধানের ক্লাস থাকবে।"},
+      {"question": "Higher Mathematics কি অন্তর্ভুক্ত?", "answer": "হ্যাঁ, দুই পত্রের উচ্চতর গণিত অন্তর্ভুক্ত।"},
+      {"question": "Admission preparation থাকবে?", "answer": "ভিত্তি তৈরির জন্য কিছু admission-oriented problem solving session থাকবে।"}
+    ],
+    "tags": ["HSC", "HSC Science", "Class 11", "Class 12", "Physics", "Chemistry", "Biology"],
+    "isFeatured": true,
+    "isBestseller": true,
+    "isPublished": true
+  },
+  {
+    "id": "hsc_humanities_2028",
+    "title": "HSC Humanities Complete Preparation Course",
+    "slug": "hsc-humanities-complete-preparation",
+    "subtitle": "একাদশ-দ্বাদশ শ্রেণির মানবিক বিভাগের সকল বিষয়ের প্রস্তুতি",
+    "description": "HSC মানবিক বিভাগের শিক্ষার্থীদের জন্য বাংলা, ইংরেজি, ICT, পৌরনীতি ও সুশাসন, অর্থনীতি, ইতিহাস, ভূগোল, ইসলামের ইতিহাস ও সংস্কৃতিসহ প্রয়োজনীয় বিষয়ের পূর্ণাঙ্গ প্রস্তুতি।",
+    "thumbnail": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=1200",
+    "category": "Academic",
+    "subCategory": "HSC Preparation",
+    "level": "Higher Secondary",
+    "class": "11-12",
+    "exam": "HSC",
+    "batch": "HSC 2028",
+    "group": "Humanities",
+    "curriculum": "NCTB",
+    "medium": "Bangla",
+    "language": "Bangla",
+    "subjects": [
+      {
+        "id": "hsc_hum_bangla",
+        "name": "Bangla",
+        "nameBn": "বাংলা",
+        "papers": ["Bangla 1st Paper", "Bangla 2nd Paper"],
+        "topics": ["গদ্য", "পদ্য", "নাটক", "উপন্যাস", "বাংলা ব্যাকরণ", "ধ্বনি", "শব্দ", "বাক্য", "সারাংশ", "ভাবসম্প্রসারণ", "প্রতিবেদন", "রচনা"]
+      },
+      {
+        "id": "hsc_hum_english",
+        "name": "English",
+        "nameBn": "ইংরেজি",
+        "papers": ["English 1st Paper", "English 2nd Paper"],
+        "topics": ["Reading Comprehension", "Summary", "Information Transfer", "Vocabulary", "Grammar", "Tense", "Preposition", "Voice", "Narration", "Modifiers", "Connectors", "Paragraph", "Composition", "Email", "Report Writing"]
+      },
+      {
+        "id": "hsc_hum_ict",
+        "name": "ICT",
+        "nameBn": "তথ্য ও যোগাযোগ প্রযুক্তি",
+        "papers": ["ICT"],
+        "topics": ["ICT Concepts", "Communication Systems", "Number Systems", "Digital Devices", "Web Design", "HTML", "Programming", "Database", "Networking", "Cyber Security"]
+      },
+      {
+        "id": "hsc_hum_civics",
+        "name": "Civics and Good Governance",
+        "nameBn": "পৌরনীতি ও সুশাসন",
+        "papers": ["Civics 1st Paper", "Civics 2nd Paper"],
+        "topics": ["Civics Concepts", "State", "Government", "Sovereignty", "Democracy", "Constitution", "Citizenship", "Fundamental Rights", "Public Administration", "Good Governance", "Bangladesh Government", "Election System"]
+      },
+      {
+        "id": "hsc_hum_economics",
+        "name": "Economics",
+        "nameBn": "অর্থনীতি",
+        "papers": ["Economics 1st Paper", "Economics 2nd Paper"],
+        "topics": ["Basic Economics", "Demand and Supply", "Utility", "Production", "Market", "National Income", "Money", "Banking", "Inflation", "Public Finance", "International Trade", "Bangladesh Economy"]
+      },
+      {
+        "id": "hsc_hum_history",
+        "name": "History",
+        "nameBn": "ইতিহাস",
+        "papers": ["History 1st Paper", "History 2nd Paper"],
+        "topics": ["Ancient Civilization", "Medieval History", "Modern History", "Colonialism", "World Wars", "Political Movements", "South Asian History", "Bangladesh History", "Liberation War"]
+      },
+      {
+        "id": "hsc_hum_geography",
+        "name": "Geography",
+        "nameBn": "ভূগোল",
+        "papers": ["Geography 1st Paper", "Geography 2nd Paper"],
+        "topics": ["Physical Geography", "Earth Structure", "Atmosphere", "Climate", "Landforms", "Population Geography", "Human Geography", "Natural Resources", "Environmental Geography", "Bangladesh Geography"]
+      },
+      {
+        "id": "hsc_hum_islamic_history",
+        "name": "Islamic History and Culture",
+        "nameBn": "ইসলামের ইতিহাস ও সংস্কৃতি",
+        "papers": ["Islamic History 1st Paper", "Islamic History 2nd Paper"],
+        "topics": ["Pre-Islamic Arabia", "Early Islamic History", "The Umayyad Caliphate", "The Abbasid Caliphate", "Islamic Civilization", "Muslim Rule in India", "Mughal Empire", "Muslim Heritage in Bengal"]
+      },
+      {
+        "id": "hsc_hum_logic",
+        "name": "Logic",
+        "nameBn": "যুক্তিবিদ্যা",
+        "papers": ["Logic 1st Paper", "Logic 2nd Paper"],
+        "topics": ["Introduction to Logic", "Terms and Propositions", "Reasoning", "Deduction", "Induction", "Syllogism", "Fallacies", "Scientific Method"]
+      },
+      {
+        "id": "hsc_hum_sociology",
+        "name": "Sociology",
+        "nameBn": "সমাজবিজ্ঞান",
+        "papers": ["Sociology 1st Paper", "Sociology 2nd Paper"],
+        "topics": ["Introduction to Sociology", "Society", "Culture", "Socialization", "Social Institutions", "Social Stratification", "Social Change", "Bangladesh Society", "Social Problems"]
+      },
+      {
+        "id": "hsc_hum_psychology",
+        "name": "Psychology",
+        "nameBn": "মনোবিজ্ঞান",
+        "papers": ["Psychology 1st Paper", "Psychology 2nd Paper"],
+        "topics": ["Introduction to Psychology", "Learning", "Memory", "Motivation", "Emotion", "Intelligence", "Personality", "Development", "Mental Processes"]
+      }
+    ],
+    "learningOutcomes": ["মানবিক বিভাগের গুরুত্বপূর্ণ বিষয়গুলোর বিশ্লেষণী জ্ঞান তৈরি হবে।", "ইতিহাস, অর্থনীতি ও পৌরনীতির ধারণা পরিষ্কার হবে।", "বোর্ড পরীক্ষার CQ ও MCQ সমাধান করতে পারবে।", "HSC পরীক্ষার পূর্ণাঙ্গ প্রস্তুতি সম্পন্ন হবে।"],
+    "courseDetails": {
+      "duration": "24 Months",
+      "totalSubjects": 11,
+      "classDuration": "75-120 Minutes",
+      "classFormat": ["Live Class", "Recorded Class", "Discussion Session", "Revision Class"],
+      "schedule": {"daysPerWeek": 6, "classTime": "06:30 PM - 09:30 PM", "timezone": "Asia/Dhaka"},
+      "accessDuration": "Until HSC Examination"
+    },
+    "features": [
+      {"title": "Live Academic Classes", "description": "সকল বিষয়ের লাইভ ক্লাস।", "icon": "video"},
+      {"title": "Creative Question Solving", "description": "সৃজনশীল প্রশ্নের বিশ্লেষণ ও সমাধান।", "icon": "book-open"},
+      {"title": "Board Question Analysis", "description": "বোর্ড প্রশ্নের ব্যাখ্যা।", "icon": "file-text"},
+      {"title": "Daily MCQ Exams", "description": "প্রতিদিন MCQ পরীক্ষা।", "icon": "clipboard-check"},
+      {"title": "Revision Classes", "description": "পরীক্ষার আগে বিশেষ রিভিশন।", "icon": "refresh-cw"}
+    ],
+    "examination": {
+      "dailyQuiz": true,
+      "weeklyExam": true,
+      "monthlyExam": true,
+      "modelTests": 12,
+      "examTypes": ["MCQ", "CQ", "Written", "Chapter-wise", "Full Syllabus"],
+      "instantResult": true,
+      "performanceReport": true,
+      "leaderboard": true
+    },
+    "studyMaterials": ["Lecture Sheets", "Subject Notes", "Historical Timelines", "Maps", "Board Questions", "MCQ Bank", "Model Tests"],
+    "pricing": {
+      "currency": "BDT",
+      "regularPrice": 22000,
+      "discountPrice": 17000,
+      "discountPercentage": 23,
+      "paymentOptions": ["bKash", "Nagad", "Rocket", "Card"],
+      "installmentAvailable": true,
+      "installmentCount": 4
+    },
+    "enrollment": {
+      "status": "open",
+      "maximumStudents": 500,
+      "enrolledStudents": 0,
+      "requirements": ["HSC Humanities Student", "Internet connection", "Smartphone or Computer"]
+    },
+    "reviews": {"averageRating": 4.8, "totalReviews": 0},
+    "certificate": {"available": true, "type": "Course Completion Certificate"},
+    "support": {"available": true, "channels": ["In-app Support", "Email", "WhatsApp"]},
+    "faqs": [
+      {"question": "সব মানবিক বিষয় কি থাকবে?", "answer": "কোর্সে তালিকাভুক্ত বিষয়গুলো থাকবে। নিজের নির্বাচিত ঐচ্ছিক বিষয়ের সঙ্গে মিলিয়ে ভর্তি হতে হবে।"},
+      {"question": "বোর্ড পরীক্ষার সাজেশন থাকবে?", "answer": "হ্যাঁ, অধ্যায়ভিত্তিক প্রস্তুতি, বোর্ড প্রশ্ন এবং মডেল টেস্ট থাকবে।"}
+    ],
+    "tags": ["HSC", "Humanities", "Arts", "Class 11", "Class 12", "NCTB"],
+    "isFeatured": true,
+    "isBestseller": false,
+    "isPublished": true
+  },
+  {
+    "id": "hsc_commerce_2028",
+    "title": "HSC Business Studies Complete Preparation Course",
+    "slug": "hsc-business-studies-complete-preparation",
+    "subtitle": "একাদশ-দ্বাদশ শ্রেণির ব্যবসায় শিক্ষা বিভাগের সম্পূর্ণ প্রস্তুতি",
+    "description": "HSC ব্যবসায় শিক্ষা বিভাগের শিক্ষার্থীদের জন্য বাংলা, ইংরেজি, ICT, হিসাববিজ্ঞান, ফিন্যান্স, ব্যাংকিং ও বিমা, ব্যবসায় সংগঠন ও ব্যবস্থাপনা, উৎপাদন ব্যবস্থাপনা ও বিপণন এবং অর্থনীতির পূর্ণাঙ্গ প্রস্তুতি।",
+    "thumbnail": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200",
+    "category": "Academic",
+    "subCategory": "HSC Preparation",
+    "level": "Higher Secondary",
+    "class": "11-12",
+    "exam": "HSC",
+    "batch": "HSC 2028",
+    "group": "Business Studies",
+    "curriculum": "NCTB",
+    "medium": "Bangla",
+    "language": "Bangla",
+    "subjects": [
+      {
+        "id": "hsc_com_bangla",
+        "name": "Bangla",
+        "nameBn": "বাংলা",
+        "papers": ["Bangla 1st Paper", "Bangla 2nd Paper"],
+        "topics": ["গদ্য", "পদ্য", "নাটক", "উপন্যাস", "ব্যাকরণ", "ধ্বনি", "শব্দ", "বাক্য", "সারাংশ", "ভাবসম্প্রসারণ", "প্রতিবেদন", "রচনা"]
+      },
+      {
+        "id": "hsc_com_english",
+        "name": "English",
+        "nameBn": "ইংরেজি",
+        "papers": ["English 1st Paper", "English 2nd Paper"],
+        "topics": ["Reading Comprehension", "Summary", "Vocabulary", "Grammar", "Tense", "Preposition", "Voice", "Narration", "Modifiers", "Connectors", "Paragraph", "Composition", "Email", "Report Writing"]
+      },
+      {
+        "id": "hsc_com_ict",
+        "name": "ICT",
+        "nameBn": "তথ্য ও যোগাযোগ প্রযুক্তি",
+        "papers": ["ICT"],
+        "topics": ["ICT Concepts", "Number Systems", "Digital Devices", "Communication Systems", "Web Design", "HTML", "Programming", "Database Management", "Networking", "Cyber Security"]
+      },
+      {
+        "id": "hsc_com_accounting",
+        "name": "Accounting",
+        "nameBn": "হিসাববিজ্ঞান",
+        "papers": ["Accounting 1st Paper", "Accounting 2nd Paper"],
+        "topics": ["Introduction to Accounting", "Accounting Principles", "Transactions", "Journal", "Ledger", "Trial Balance", "Financial Statements", "Adjusting Entries", "Depreciation", "Bank Reconciliation", "Partnership Accounts", "Company Accounts", "Cost Accounting"]
+      },
+      {
+        "id": "hsc_com_finance",
+        "name": "Finance, Banking and Insurance",
+        "nameBn": "ফিন্যান্স, ব্যাংকিং ও বিমা",
+        "papers": ["Finance 1st Paper", "Finance 2nd Paper"],
+        "topics": ["Introduction to Finance", "Time Value of Money", "Financial Planning", "Capital Budgeting", "Risk and Return", "Banking System", "Central Bank", "Commercial Banking", "Insurance Principles", "Life Insurance", "General Insurance", "Financial Markets"]
+      },
+      {
+        "id": "hsc_com_management",
+        "name": "Business Organization and Management",
+        "nameBn": "ব্যবসায় সংগঠন ও ব্যবস্থাপনা",
+        "papers": ["Management 1st Paper", "Management 2nd Paper"],
+        "topics": ["Business Concepts", "Business Ownership", "Partnership", "Joint Stock Company", "Business Environment", "Management Principles", "Planning", "Organizing", "Staffing", "Leadership", "Motivation", "Controlling"]
+      },
+      {
+        "id": "hsc_com_marketing",
+        "name": "Production Management and Marketing",
+        "nameBn": "উৎপাদন ব্যবস্থাপনা ও বিপণন",
+        "papers": ["Marketing 1st Paper", "Marketing 2nd Paper"],
+        "topics": ["Production Concepts", "Production Planning", "Quality Control", "Inventory Management", "Marketing Concepts", "Market Segmentation", "Consumer Behaviour", "Product Strategy", "Pricing", "Promotion", "Distribution", "Digital Marketing"]
+      },
+      {
+        "id": "hsc_com_economics",
+        "name": "Economics",
+        "nameBn": "অর্থনীতি",
+        "papers": ["Economics 1st Paper", "Economics 2nd Paper"],
+        "topics": ["Basic Economics", "Demand and Supply", "Utility", "Production", "Market", "National Income", "Money", "Banking", "Inflation", "Public Finance", "International Trade", "Bangladesh Economy"]
+      },
+      {
+        "id": "hsc_com_statistics",
+        "name": "Statistics",
+        "nameBn": "পরিসংখ্যান",
+        "papers": ["Statistics 1st Paper", "Statistics 2nd Paper"],
+        "topics": ["Statistical Data", "Frequency Distribution", "Measures of Central Tendency", "Dispersion", "Correlation", "Regression", "Probability", "Index Numbers", "Time Series"]
+      }
+    ],
+    "learningOutcomes": ["হিসাববিজ্ঞানের জটিল সমস্যা সমাধান করতে পারবে।", "Finance ও Banking-এর ধারণা তৈরি হবে।", "Business Management ও Marketing বুঝতে পারবে।", "HSC বোর্ড পরীক্ষার পূর্ণাঙ্গ প্রস্তুতি হবে।"],
+    "courseDetails": {
+      "duration": "24 Months",
+      "totalSubjects": 9,
+      "classDuration": "75-120 Minutes",
+      "classFormat": ["Live Class", "Recorded Class", "Problem Solving", "Case Study", "Revision Class"],
+      "schedule": {"daysPerWeek": 6, "classTime": "06:30 PM - 09:30 PM", "timezone": "Asia/Dhaka"},
+      "accessDuration": "Until HSC Examination"
+    },
+    "features": [
+      {"title": "Live Classes", "description": "সকল বিষয়ের বিস্তারিত লাইভ ক্লাস।", "icon": "video"},
+      {"title": "Accounting Problem Solving", "description": "হিসাববিজ্ঞানের ধাপে ধাপে সমাধান।", "icon": "calculator"},
+      {"title": "Business Case Studies", "description": "বাস্তব ব্যবসায়িক উদাহরণ বিশ্লেষণ।", "icon": "briefcase-business"},
+      {"title": "Board Question Analysis", "description": "বিগত বোর্ড প্রশ্নের সমাধান।", "icon": "file-text"},
+      {"title": "Model Tests", "description": "HSC পরীক্ষার মডেল টেস্ট।", "icon": "clipboard-check"}
+    ],
+    "examination": {
+      "dailyQuiz": true,
+      "weeklyExam": true,
+      "monthlyExam": true,
+      "modelTests": 12,
+      "examTypes": ["MCQ", "CQ", "Written", "Numerical", "Chapter-wise", "Full Syllabus"],
+      "instantResult": true,
+      "answerExplanation": true,
+      "performanceReport": true,
+      "leaderboard": true
+    },
+    "studyMaterials": ["Lecture Sheets", "Accounting Worksheets", "Finance Notes", "Formula Sheets", "Case Studies", "Board Questions", "Model Tests"],
+    "pricing": {
+      "currency": "BDT",
+      "regularPrice": 24000,
+      "discountPrice": 18000,
+      "discountPercentage": 25,
+      "paymentOptions": ["bKash", "Nagad", "Rocket", "Card"],
+      "installmentAvailable": true,
+      "installmentCount": 4
+    },
+    "enrollment": {
+      "status": "open",
+      "maximumStudents": 500,
+      "enrolledStudents": 0,
+      "requirements": ["HSC Business Studies Student", "Internet connection", "Smartphone or Computer"]
+    },
+    "reviews": {"averageRating": 4.8, "totalReviews": 0},
+    "certificate": {"available": true, "type": "Course Completion Certificate"},
+    "support": {"available": true, "channels": ["In-app Support", "Email", "WhatsApp"]},
+    "faqs": [
+      {"question": "হিসাববিজ্ঞান কি সম্পূর্ণভাবে শেখানো হবে?", "answer": "হ্যাঁ, দুই পত্রের হিসাববিজ্ঞানের বিষয় ও সমস্যা সমাধান শেখানো হবে।"},
+      {"question": "Marketing ও Management কি থাকবে?", "answer": "হ্যাঁ, দুইটি বিষয়ই আলাদা করে অন্তর্ভুক্ত থাকবে।"}
+    ],
+    "tags": ["HSC", "Commerce", "Business Studies", "Accounting", "Class 11", "Class 12"],
+    "isFeatured": true,
+    "isBestseller": false,
+    "isPublished": true
+  }
+]
